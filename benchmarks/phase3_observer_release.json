@@ -1,0 +1,93 @@
+{
+  "scope": "Observer-only benchmark: excludes SQLite, archive PNGs and full-frame host copies.",
+  "frames": 1000,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "seed": "321321",
+  "batch": 8,
+  "initialization_seconds": 0.6563694,
+  "elapsed_seconds": 5.6844925,
+  "images_per_second": 175.91719929263692,
+  "eligible_components": 10657,
+  "overflow_passes": 0,
+  "host_transfers": 2000,
+  "generation_gpu_ms": 108.26015973091125,
+  "timings": {
+    "gpu_connectivity_ms": 844.7503073066473,
+    "gpu_root_compaction_ms": 410.90159644186497,
+    "gpu_geometry_features_ms": 180.1654083058238,
+    "gpu_packing_ms": 15.277728039538488,
+    "gpu_line_distribution_ms": 3499.2502748966217,
+    "label_compaction_feature_sync_seconds": 5.092932199999983,
+    "packet_transfer_seconds": 0.0008077000000072942,
+    "cpu_geometry_seconds": 0.2919052000000466
+  },
+  "hardware": {
+    "process_ram_mib": {
+      "min": 27.2421875,
+      "max": 272.8203125
+    },
+    "temperature": {
+      "min": 67.0,
+      "max": 72.0
+    },
+    "power": {
+      "min": 46.38,
+      "max": 95.77
+    },
+    "utilization": {
+      "min": 0.0,
+      "max": 90.0
+    },
+    "clock": {
+      "min": 1605.0,
+      "max": 1875.0
+    },
+    "memory": {
+      "min": 794.0,
+      "max": 1024.0
+    },
+    "capacity": {
+      "min": 8192.0,
+      "max": 8192.0
+    }
+  },
+  "fingerprint": {
+    "implementation": "phase3-observer-v1",
+    "source_sha256": "e90245d2b0958e99c2d2ecb1d490ce33516266ace6e0cc0dfe190a2e5c348205",
+    "files": {
+      "phase3.py": "ac5c8ef34bbca3e7128e3e7a0f7ad6b12b3e7c10db52d7a8d43d431b4d7ac5a4",
+      "explorer/gpu.py": "ea9c304001e028e0183f69ffeb8e8b81ae00e057e495f1cca62e79a36e2c0562",
+      "explorer/kernels.cu": "45df848399d10f469749d1c2761932fee86437fdcc4f3bcef4fbbca8b48d1521",
+      "explorer/geometry_kernels.cu": "97b3693f6613e7bd8db58b01617f2734432f4508bed278c44017a368637b4ab7",
+      "explorer/geometry3.py": "dec0fe0d9cec6c67ffacde9dd77692f9113f7e7854b9feecc90d000759a3b74c",
+      "explorer/observer3.py": "2a7b326888bffdb817fadbd822cbce08d93a25fb6fdf5fe86641169947f8ab99",
+      "explorer/rarity3.py": "117d47958ae6343331d17d49e69efb911c64e59586a44826104dc09d528f6eee",
+      "explorer/stats3.py": "ada6f637862272ddf5e5616eacb6bd7b4ddd2c59d6d43e80fe46089baa5ee5b9",
+      "explorer/archive3.py": "a7d99edf25941d97e939476de70ba07f285e79f2dad66c17a618544bbb86d48d",
+      "explorer/provenance3.py": "843d2b1d87f5997c18c2fa5cf29f89b2922de8ff10334b19cdf3a60610cc5643",
+      "explorer/monitor3.py": "ad5ceb7b15a34a7315c243937e093745529eeab09938ce7954ce4d3fc60e8112",
+      "explorer/runner3.py": "2189bc00d491bb0010b56e12221dcc6b9047ef9bae67eb2c8e267768f536d5be",
+      "explorer/selection3.py": "88161d1208b2dc1b72acea800fda28866b95b0715e2ba98a3acb46cc13a951b9",
+      "explorer/views3.py": "1a5d5d975d616d5629acdf4dd055baddf8b9737c060e99114deb6e6a5fc577af",
+      "reborn.py": "f8159b4b2426e31c601c479f49f3dbd36ba1ddaa9bad5fd6b7ec3a7763000ad5",
+      "live_stats.py": "23efee315aa0673e269da3c5b07773264347b674015744c29e4b526dd28ba697",
+      "requirements.txt": "a283c2ae305ac5dd5d82c30d8fc0f2397fc77f3eb53079473ff308990ddad81b"
+    },
+    "generator": "philox4x32-10-le-v1",
+    "observation_model": "maximal-four-neighbour-rgb-linf-v1",
+    "runtime": {
+      "python": "3.8.10",
+      "sqlite": "3.35.5",
+      "packages": {
+        "numpy": "1.24.4",
+        "Pillow": "10.0.0",
+        "cupy-cuda11x": "12.3.0"
+      }
+    }
+  },
+  "pool_used_after_close": 0,
+  "pool_reserved_after_close": 0
+}

@@ -1,0 +1,366 @@
+{
+  "validation\\phase3_baseline_z": {
+    "runs": [
+      [
+        1000,
+        14.6637145,
+        0
+      ]
+    ],
+    "benchmarks": [
+      {
+        "type": "session",
+        "algorithm": "components-v2-philox10",
+        "run": "3b98b5cd1e074f5e8113e31188dbcfab",
+        "status": "complete",
+        "images": 1000,
+        "wall_seconds": 14.798033499999999,
+        "paused_seconds": 0,
+        "hardware_ranges": {
+          "temperature": {
+            "min": 68.0,
+            "max": 73.0
+          },
+          "power": {
+            "min": 47.21,
+            "max": 95.74
+          },
+          "utilization": {
+            "min": 2.0,
+            "max": 89.0
+          },
+          "clock": {
+            "min": 1605.0,
+            "max": 1875.0
+          },
+          "memory": {
+            "min": 972.0,
+            "max": 1268.0
+          },
+          "capacity": {
+            "min": 8192.0,
+            "max": 8192.0
+          }
+        },
+        "storage_bytes": 2436389
+      }
+    ],
+    "database_integrity": "ok",
+    "files": 42,
+    "storage_bytes": 153709,
+    "png_files": [
+      "leaders.png",
+      "archive\\18\\18ab4166c106f1c592ba3428e3c317192091fd0b32cf0150757f498f8c44f76e\\context.png",
+      "archive\\25\\25f95b577c0b21df5fed58072c6196493be5a54ecf781465efb88d6fc0d84557\\context.png",
+      "archive\\27\\278498074e8afab10762e50a0a20db9dea86529da37784c51794f7c4279ccb89\\context.png",
+      "archive\\4c\\4cf895e6ce9f3053e49fe9af81ed44af028af08b526fdd746cd3d63d65c23953\\context.png",
+      "archive\\4d\\4df0efd3c2654e232df7dd065670ab146ed841eab837132db4431b007f00eb12\\context.png",
+      "archive\\62\\62d1afd614a614ef1911e43b675e7cb64d5952d21b7a2361a0f140d11c4481ce\\context.png",
+      "archive\\64\\64a9ca97d8b31ecf9d5c855ef38d52f1718cbfef4c7464354ff683411ef78c6d\\context.png",
+      "archive\\73\\739ddb1bf1888ef9746b324742c9a7ddee98ea962249a0d5071c8cbb9cd31f37\\context.png",
+      "archive\\7f\\7fa35131cceaed849f2d719db1e6cb0fec36ff404c4f3c401be3780463f1856f\\context.png",
+      "archive\\a4\\a46bfbe57986095efcdb4f6ad82ab5bf79de2fd2d2d1a2a0ee3e6888a12f1eed\\context.png",
+      "archive\\d6\\d666519ae6a563dfc6a82429c518fa59fd5fd187b04c5abe55281a8719dc8026\\context.png",
+      "archive\\eb\\eba166775f9c2b9c5b003f30c2af8193f27c9702751d682910731f093de8cb19\\context.png"
+    ]
+  },
+  "validation\\phase3_release_final": {
+    "runs": [
+      {
+        "id": "ca2eaaf56a5b4d299d365da77824ded1",
+        "seed": "321321",
+        "next": 1000,
+        "inflight": 0,
+        "confirmed": 1000,
+        "skipped": 0,
+        "state": "complete",
+        "runtime": 9.2663974
+      }
+    ],
+    "benchmarks": [
+      {
+        "type": "session",
+        "state": "complete",
+        "frames": 1000,
+        "elapsed_seconds": 8.5861153,
+        "images_per_second": 116.46710590993345,
+        "timings": {
+          "generation_seconds": 0.11032989999999643,
+          "aggregation_seconds": 0.9523756000000478,
+          "frame_seconds": 7.657681300000016,
+          "database_commit_seconds": 0.560830899999992,
+          "label_compaction_feature_sync_seconds": 5.0719609999999715,
+          "packet_transfer_seconds": 0.000990400000000946,
+          "cpu_geometry_seconds": 0.3597049999999964,
+          "host_transfers": 2000
+        },
+        "recovery": {
+          "recovered": 0,
+          "unknown_originals_preserved": []
+        },
+        "hardware": {
+          "process_ram_mib": {
+            "min": 28.40625,
+            "max": 275.19140625
+          },
+          "temperature": {
+            "min": 69.0,
+            "max": 73.0
+          },
+          "power": {
+            "min": 47.77,
+            "max": 86.0
+          },
+          "utilization": {
+            "min": 2.0,
+            "max": 61.0
+          },
+          "clock": {
+            "min": 1605.0,
+            "max": 1875.0
+          },
+          "memory": {
+            "min": 794.0,
+            "max": 1024.0
+          },
+          "capacity": {
+            "min": 8192.0,
+            "max": 8192.0
+          }
+        },
+        "storage_bytes": 4866706
+      }
+    ],
+    "p3_records_rows": 44,
+    "p3_hist_rows": 946,
+    "p3_coverage_rows": 167,
+    "p3_populations_rows": 4,
+    "p3_art_rows": 0,
+    "p3_intents_rows": 0,
+    "invalid_coverage": 0,
+    "eligible_components": 10657,
+    "art_counts": [],
+    "database_integrity": "ok",
+    "files": 6,
+    "storage_bytes": 660154,
+    "png_files": []
+  },
+  "validation\\phase3_soak": {
+    "runs": [
+      {
+        "id": "324833049dbb437f964a8b82591ead4b",
+        "seed": "9698660814002878598",
+        "next": 34696,
+        "inflight": 0,
+        "confirmed": 34689,
+        "skipped": 7,
+        "state": "complete",
+        "runtime": 450.0236212999989
+      }
+    ],
+    "benchmarks": [
+      {
+        "type": "session",
+        "state": "complete",
+        "frames": 3545,
+        "elapsed_seconds": 29.3280832,
+        "images_per_second": 120.87390695891098,
+        "timings": {
+          "generation_seconds": 0.3936016000000322,
+          "aggregation_seconds": 3.353342900000243,
+          "frame_seconds": 26.07532000000002,
+          "database_commit_seconds": 1.9574110000000182,
+          "label_compaction_feature_sync_seconds": 17.81160309999986,
+          "packet_transfer_seconds": 0.00350319999984805,
+          "cpu_geometry_seconds": 1.190362100000307,
+          "host_transfers": 7092
+        },
+        "recovery": {
+          "recovered": 0,
+          "unknown_originals_preserved": []
+        },
+        "hardware": {
+          "process_ram_mib": {
+            "min": 28.34765625,
+            "max": 287.80859375
+          },
+          "temperature": {
+            "min": 72.0,
+            "max": 77.0
+          },
+          "power": {
+            "min": 62.53,
+            "max": 90.02
+          },
+          "utilization": {
+            "min": 44.0,
+            "max": 63.0
+          },
+          "clock": {
+            "min": 1860.0,
+            "max": 1875.0
+          },
+          "memory": {
+            "min": 794.0,
+            "max": 1024.0
+          },
+          "capacity": {
+            "min": 8192.0,
+            "max": 8192.0
+          }
+        },
+        "storage_bytes": 5006090
+      },
+      {
+        "type": "autotune",
+        "selected": 32,
+        "measurements": [
+          {
+            "batch": 1,
+            "observer_fps": 20.751731472594745,
+            "estimated_checkpointed_fps": 20.02601379191569
+          },
+          {
+            "batch": 4,
+            "observer_fps": 166.0295283516173,
+            "estimated_checkpointed_fps": 154.80834726608447
+          },
+          {
+            "batch": 8,
+            "observer_fps": 173.86523053986244,
+            "estimated_checkpointed_fps": 167.5078702525914
+          },
+          {
+            "batch": 16,
+            "observer_fps": 178.51643913258857,
+            "estimated_checkpointed_fps": 175.10470714284924
+          },
+          {
+            "batch": 32,
+            "observer_fps": 177.26778819933864,
+            "estimated_checkpointed_fps": 175.56935908679782
+          }
+        ],
+        "benchmark_seed": 0,
+        "excluded_from_observations": true
+      },
+      {
+        "type": "session",
+        "state": "complete",
+        "frames": 10656,
+        "elapsed_seconds": 118.56379009999999,
+        "images_per_second": 89.8756693844928,
+        "timings": {
+          "generation_seconds": 1.1385795999999146,
+          "aggregation_seconds": 9.9983105000006,
+          "frame_seconds": 114.42426770000012,
+          "database_commit_seconds": 2.110899600000039,
+          "label_compaction_feature_sync_seconds": 72.29185210000082,
+          "packet_transfer_seconds": 0.0112101999986578,
+          "cpu_geometry_seconds": 3.46498069999906,
+          "host_transfers": 21312
+        },
+        "recovery": {
+          "recovered": 0,
+          "unknown_originals_preserved": []
+        },
+        "hardware": {
+          "process_ram_mib": {
+            "min": 20.4296875,
+            "max": 275.9453125
+          },
+          "temperature": {
+            "min": 76.0,
+            "max": 82.0
+          },
+          "power": {
+            "min": 52.62,
+            "max": 93.07
+          },
+          "utilization": {
+            "min": 0.0,
+            "max": 78.0
+          },
+          "clock": {
+            "min": 1605.0,
+            "max": 1860.0
+          },
+          "memory": {
+            "min": 794.0,
+            "max": 1166.0
+          },
+          "capacity": {
+            "min": 8192.0,
+            "max": 8192.0
+          }
+        },
+        "storage_bytes": 5198938
+      },
+      {
+        "type": "session",
+        "state": "complete",
+        "frames": 20488,
+        "elapsed_seconds": 299.3829444,
+        "images_per_second": 68.43409213260446,
+        "timings": {
+          "generation_seconds": 2.2969971999992254,
+          "aggregation_seconds": 19.3930906999866,
+          "frame_seconds": 239.70931370000056,
+          "database_commit_seconds": 16.49125860000123,
+          "label_compaction_feature_sync_seconds": 103.36972070000161,
+          "packet_transfer_seconds": 0.021014699998602282,
+          "cpu_geometry_seconds": 6.825798899995334,
+          "host_transfers": 40976
+        },
+        "recovery": {
+          "recovered": 0,
+          "unknown_originals_preserved": []
+        },
+        "hardware": {
+          "process_ram_mib": {
+            "min": 17.8359375,
+            "max": 276.51953125
+          },
+          "temperature": {
+            "min": 76.0,
+            "max": 82.0
+          },
+          "power": {
+            "min": 52.15,
+            "max": 92.35
+          },
+          "utilization": {
+            "min": 0.0,
+            "max": 66.0
+          },
+          "clock": {
+            "min": 1605.0,
+            "max": 1845.0
+          },
+          "memory": {
+            "min": 794.0,
+            "max": 1024.0
+          },
+          "capacity": {
+            "min": 8192.0,
+            "max": 8192.0
+          }
+        },
+        "storage_bytes": 5260282
+      }
+    ],
+    "p3_records_rows": 79,
+    "p3_hist_rows": 1532,
+    "p3_coverage_rows": 167,
+    "p3_populations_rows": 4,
+    "p3_art_rows": 0,
+    "p3_intents_rows": 0,
+    "invalid_coverage": 0,
+    "eligible_components": 371507,
+    "art_counts": [],
+    "database_integrity": "ok",
+    "files": 6,
+    "storage_bytes": 991930,
+    "png_files": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "before": 0,
+  "after": 50,
+  "scientific_records_preserved": true,
+  "scientific_sha256_before": "cfc2b2ef665d4a9fec51bbbd14408f40d1c519f257a19c1fbca084aaa2a18df4",
+  "scientific_sha256_after": "cfc2b2ef665d4a9fec51bbbd14408f40d1c519f257a19c1fbca084aaa2a18df4",
+  "example_frame_16108": [
+    {
+      "serial": "IR-00000078",
+      "area": 4,
+      "range": 7,
+      "tolerances": [
+        8,
+        16,
+        24
+      ],
+      "record_links": 3
+    }
+  ]
+}

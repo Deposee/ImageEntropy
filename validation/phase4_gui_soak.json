@@ -1,0 +1,747 @@
+{
+  "elapsed_seconds": 460.23499999999876,
+  "qt_platform": "offscreen",
+  "max_event_gap_seconds": 0.04700000000048021,
+  "p99_event_gap_seconds": 0.04700000000048021,
+  "peak_ram_mib": 136.90625,
+  "errors": [],
+  "samples": [
+    {
+      "elapsed": 0.0,
+      "ram_mib": 73.171875,
+      "frame_cache": 0,
+      "thumbnail_cache": 0,
+      "pending": 1,
+      "state": "starting"
+    },
+    {
+      "elapsed": 5.015999999999622,
+      "ram_mib": 73.40625,
+      "frame_cache": 0,
+      "thumbnail_cache": 0,
+      "pending": 0,
+      "state": "searching"
+    },
+    {
+      "elapsed": 10.031999999999243,
+      "ram_mib": 73.40625,
+      "frame_cache": 0,
+      "thumbnail_cache": 0,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 15.031999999999243,
+      "ram_mib": 73.40625,
+      "frame_cache": 0,
+      "thumbnail_cache": 0,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 20.04699999999866,
+      "ram_mib": 98.98828125,
+      "frame_cache": 24883200,
+      "thumbnail_cache": 372240,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 25.063000000000102,
+      "ram_mib": 99.0,
+      "frame_cache": 24883200,
+      "thumbnail_cache": 372240,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 30.063000000000102,
+      "ram_mib": 99.0859375,
+      "frame_cache": 24883200,
+      "thumbnail_cache": 372240,
+      "pending": 0,
+      "state": "complete"
+    },
+    {
+      "elapsed": 35.0630000000001,
+      "ram_mib": 118.33984375,
+      "frame_cache": 43545600,
+      "thumbnail_cache": 686160,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 40.0630000000001,
+      "ram_mib": 118.296875,
+      "frame_cache": 43545600,
+      "thumbnail_cache": 686160,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 45.0630000000001,
+      "ram_mib": 118.3046875,
+      "frame_cache": 43545600,
+      "thumbnail_cache": 686160,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 50.07799999999952,
+      "ram_mib": 131.7265625,
+      "frame_cache": 49766400,
+      "thumbnail_cache": 792000,
+      "pending": 1,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 55.07799999999952,
+      "ram_mib": 136.90625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 969120,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 60.10999999999876,
+      "ram_mib": 12.94140625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 969120,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 65.125,
+      "ram_mib": 13.46484375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 969120,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 70.125,
+      "ram_mib": 39.8671875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1245600,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 75.125,
+      "ram_mib": 39.90625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1245600,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 80.125,
+      "ram_mib": 39.9765625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1245600,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 85.125,
+      "ram_mib": 52.15625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1419840,
+      "pending": 1,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 90.14099999999962,
+      "ram_mib": 52.640625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1419840,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 95.15699999999924,
+      "ram_mib": 52.6796875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1419840,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 100.15699999999924,
+      "ram_mib": 59.2265625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1493280,
+      "pending": 0,
+      "state": "searching"
+    },
+    {
+      "elapsed": 105.15699999999924,
+      "ram_mib": 59.24609375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1493280,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 110.15699999999924,
+      "ram_mib": 59.2890625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1493280,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 115.17199999999866,
+      "ram_mib": 65.78515625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1590480,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 120.1880000000001,
+      "ram_mib": 65.85546875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1590480,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 125.20299999999952,
+      "ram_mib": 65.859375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1590480,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 130.20299999999952,
+      "ram_mib": 65.87109375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1590480,
+      "pending": 0,
+      "state": "searching"
+    },
+    {
+      "elapsed": 135.20299999999952,
+      "ram_mib": 66.359375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1590480,
+      "pending": 0,
+      "state": "searching"
+    },
+    {
+      "elapsed": 140.20299999999952,
+      "ram_mib": 66.375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1590480,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 145.21899999999914,
+      "ram_mib": 66.37890625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1590480,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 150.23499999999876,
+      "ram_mib": 74.28515625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1697760,
+      "pending": 0,
+      "state": "complete"
+    },
+    {
+      "elapsed": 155.23499999999876,
+      "ram_mib": 74.296875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1697760,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 160.25,
+      "ram_mib": 74.3046875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1697760,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 165.25,
+      "ram_mib": 79.26171875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 170.25,
+      "ram_mib": 79.4453125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 175.26599999999962,
+      "ram_mib": 79.44921875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 180.26599999999962,
+      "ram_mib": 79.45703125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 185.28199999999924,
+      "ram_mib": 79.97265625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 190.29699999999866,
+      "ram_mib": 81.00390625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 195.3130000000001,
+      "ram_mib": 81.00390625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 200.3130000000001,
+      "ram_mib": 81.50390625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 205.3130000000001,
+      "ram_mib": 81.5078125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 210.3130000000001,
+      "ram_mib": 81.5078125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 215.3130000000001,
+      "ram_mib": 81.51953125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 220.3130000000001,
+      "ram_mib": 82.0,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 225.32799999999952,
+      "ram_mib": 82.0,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 230.34399999999914,
+      "ram_mib": 82.04296875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1786320,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 235.35999999999876,
+      "ram_mib": 88.3984375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1892160,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 240.35999999999876,
+      "ram_mib": 88.53125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1892160,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 245.375,
+      "ram_mib": 88.53515625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1892160,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 250.39099999999962,
+      "ram_mib": 88.5390625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1892160,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 255.40699999999924,
+      "ram_mib": 89.203125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1892160,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 260.40699999999924,
+      "ram_mib": 89.25390625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1892160,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 265.40699999999924,
+      "ram_mib": 89.265625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1892160,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 270.42199999999866,
+      "ram_mib": 89.796875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 275.42199999999866,
+      "ram_mib": 89.93359375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 280.42199999999866,
+      "ram_mib": 89.9375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 285.4380000000001,
+      "ram_mib": 89.9375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 290.4380000000001,
+      "ram_mib": 90.51953125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 295.4529999999995,
+      "ram_mib": 90.53125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 300.4529999999995,
+      "ram_mib": 90.53515625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "searching"
+    },
+    {
+      "elapsed": 305.4529999999995,
+      "ram_mib": 90.92578125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 310.46899999999914,
+      "ram_mib": 91.01171875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 315.48499999999876,
+      "ram_mib": 91.015625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 320.5,
+      "ram_mib": 91.03515625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 325.5159999999996,
+      "ram_mib": 91.65625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 330.53199999999924,
+      "ram_mib": 91.66015625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 335.53199999999924,
+      "ram_mib": 91.69140625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 1980720,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 340.54699999999866,
+      "ram_mib": 92.68359375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 345.5630000000001,
+      "ram_mib": 92.81640625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 350.5630000000001,
+      "ram_mib": 92.8359375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 355.5630000000001,
+      "ram_mib": 93.40625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 360.5779999999995,
+      "ram_mib": 93.42578125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 365.59399999999914,
+      "ram_mib": 13.47265625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 370.60999999999876,
+      "ram_mib": 20.578125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "searching"
+    },
+    {
+      "elapsed": 375.625,
+      "ram_mib": 20.62890625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 380.6409999999996,
+      "ram_mib": 20.66796875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 385.6409999999996,
+      "ram_mib": 20.8671875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 390.6409999999996,
+      "ram_mib": 21.546875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 395.65699999999924,
+      "ram_mib": 21.5625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "searching"
+    },
+    {
+      "elapsed": 400.67199999999866,
+      "ram_mib": 21.57421875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2086560,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 405.6880000000001,
+      "ram_mib": 30.06640625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2155680,
+      "pending": 0,
+      "state": "searching"
+    },
+    {
+      "elapsed": 410.7029999999995,
+      "ram_mib": 30.14453125,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2155680,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 415.7029999999995,
+      "ram_mib": 30.16015625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2155680,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 420.7029999999995,
+      "ram_mib": 30.16015625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2155680,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 425.71899999999914,
+      "ram_mib": 33.81640625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2155680,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 430.73499999999876,
+      "ram_mib": 33.82421875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2155680,
+      "pending": 0,
+      "state": "searching"
+    },
+    {
+      "elapsed": 435.73499999999876,
+      "ram_mib": 33.9375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2155680,
+      "pending": 0,
+      "state": "searching"
+    },
+    {
+      "elapsed": 440.75,
+      "ram_mib": 34.41015625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2155680,
+      "pending": 0,
+      "state": "observing"
+    },
+    {
+      "elapsed": 445.7659999999996,
+      "ram_mib": 34.4140625,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2155680,
+      "pending": 0,
+      "state": "cooldown"
+    },
+    {
+      "elapsed": 450.7659999999996,
+      "ram_mib": 34.41796875,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2155680,
+      "pending": 0,
+      "state": "complete"
+    },
+    {
+      "elapsed": 455.78199999999924,
+      "ram_mib": 34.90234375,
+      "frame_cache": 62208000,
+      "thumbnail_cache": 2155680,
+      "pending": 0,
+      "state": "complete"
+    }
+  ],
+  "cache_bounded": true
+}

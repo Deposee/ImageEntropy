@@ -1,0 +1,80 @@
+{
+  "size5": {
+    "maximum_component": 5,
+    "components": 1020
+  },
+  "size6": {
+    "maximum_component": 6,
+    "components": 1019
+  },
+  "size7": {
+    "maximum_component": 7,
+    "components": 1018
+  },
+  "size8": {
+    "maximum_component": 8,
+    "components": 1017
+  },
+  "size12": {
+    "maximum_component": 12,
+    "components": 1013
+  },
+  "size24": {
+    "maximum_component": 24,
+    "components": 1001
+  },
+  "transitive_growth": {
+    "maximum_component": 12,
+    "components": 1013
+  },
+  "white": {
+    "maximum_component": 1024,
+    "components": 1
+  },
+  "black": {
+    "maximum_component": 1024,
+    "components": 1
+  },
+  "all_edges": {
+    "maximum_component": 1024,
+    "components": 1
+  },
+  "unsigned_difference_extremes": {
+    "maximum_component": 1,
+    "components": 1024
+  },
+  "letter_in_noise": {
+    "maximum_component": 268,
+    "components": 715
+  },
+  "noise0": {
+    "maximum_component": 1,
+    "components": 1024
+  },
+  "noise8": {
+    "maximum_component": 1,
+    "components": 1024
+  },
+  "noise24": {
+    "maximum_component": 2,
+    "components": 1013
+  },
+  "noise64": {
+    "maximum_component": 5,
+    "components": 835
+  },
+  "photo": {
+    "maximum_component": 864,
+    "components": 58
+  },
+  "shuffled_photo": {
+    "maximum_component": 41,
+    "components": 610
+  },
+  "rng_smoke": {
+    "mean": 127.43499296454974,
+    "adjacent_correlation": 0.001361080843814938,
+    "note": "Smoke test only, not a proof of independence or a full RNG test suite"
+  },
+  "persistence": "Reservation recovery, skipped-frame accounting, checkpoint totals, record protection and lossless dedup passed"
+}

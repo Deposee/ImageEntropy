@@ -1,0 +1,155 @@
+{
+  "exploration": {
+    "integrity": "ok",
+    "runs": [
+      {
+        "id": "b6dfd06ecefd4472b50d04575ddb2e54",
+        "seed": "4276348258552141085",
+        "next_frame": 18144,
+        "confirmed": 18138,
+        "skipped": 6,
+        "inflight": 0,
+        "runtime": 202.9078819,
+        "state": "interrupted"
+      }
+    ],
+    "p3_records_rows": 80,
+    "p3_hist_rows": 1429,
+    "p3_coverage_rows": 167,
+    "p4_discoveries_rows": 50,
+    "p4_links_rows": 80,
+    "p4_session_hist_rows": 0,
+    "p4_invocations_rows": 0,
+    "p4_originals_rows": 0,
+    "eligible_components": 194419,
+    "invalid_coverage": 0,
+    "unresolved_intents": 0,
+    "invocations": [],
+    "missing_record_links": 0,
+    "storage": {
+      "metadata": 1660011,
+      "automatic_art": 0,
+      "protected_art": 0,
+      "caches": 0,
+      "other": 32769,
+      "total": 1692780
+    },
+    "png_files": []
+  },
+  "validation\\phase4_soak": {
+    "integrity": "ok",
+    "runs": [
+      {
+        "id": "4933eea7e48145dfaa6071caba129e91",
+        "seed": "16526355807902231261",
+        "next_frame": 32864,
+        "confirmed": 32855,
+        "skipped": 9,
+        "inflight": 0,
+        "runtime": 450.2981186999995,
+        "state": "complete"
+      }
+    ],
+    "p3_records_rows": 130,
+    "p3_hist_rows": 1510,
+    "p3_coverage_rows": 167,
+    "p4_discoveries_rows": 57,
+    "p4_links_rows": 130,
+    "p4_session_hist_rows": 1510,
+    "p4_invocations_rows": 3,
+    "p4_originals_rows": 0,
+    "eligible_components": 352938,
+    "invalid_coverage": 0,
+    "unresolved_intents": 0,
+    "invocations": [
+      {
+        "id": "03ee7d0e0f3a45c68d24976a35af2224",
+        "run": "4933eea7e48145dfaa6071caba129e91",
+        "started": 1796956865.7243803,
+        "ended": 1796956895.581522,
+        "state": "complete",
+        "frames": 2953,
+        "thermal": 10.921999999998661,
+        "manual": 0.0
+      },
+      {
+        "id": "18783feb2a164379aad04be01a7bc51f",
+        "run": "4933eea7e48145dfaa6071caba129e91",
+        "started": 1796956896.1560745,
+        "ended": 1796957016.0766172,
+        "state": "complete",
+        "frames": 8878,
+        "thermal": 64.87599999999838,
+        "manual": 0.0
+      },
+      {
+        "id": "5787aae3769b4a269284c629b2e082f7",
+        "run": "4933eea7e48145dfaa6071caba129e91",
+        "started": 1796957016.684216,
+        "ended": 1796957316.5784545,
+        "state": "complete",
+        "frames": 21024,
+        "thermal": 170.99999999999818,
+        "manual": 0.0
+      }
+    ],
+    "missing_record_links": 0,
+    "storage": {
+      "metadata": 2775469,
+      "automatic_art": 0,
+      "protected_art": 0,
+      "caches": 0,
+      "other": 32769,
+      "total": 2808238
+    },
+    "png_files": []
+  },
+  "validation\\phase4_final_release": {
+    "integrity": "ok",
+    "runs": [
+      {
+        "id": "ee623acc094247009ff385ec062e9e44",
+        "seed": "10579472944907434592",
+        "next_frame": 21008,
+        "confirmed": 21004,
+        "skipped": 4,
+        "inflight": 0,
+        "runtime": 300.1219772,
+        "state": "complete"
+      }
+    ],
+    "p3_records_rows": 124,
+    "p3_hist_rows": 1457,
+    "p3_coverage_rows": 167,
+    "p4_discoveries_rows": 50,
+    "p4_links_rows": 124,
+    "p4_session_hist_rows": 1457,
+    "p4_invocations_rows": 1,
+    "p4_originals_rows": 0,
+    "eligible_components": 224504,
+    "invalid_coverage": 0,
+    "unresolved_intents": 0,
+    "invocations": [
+      {
+        "id": "5c8361a2620e4a0d980842a1ae64baa3",
+        "run": "ee623acc094247009ff385ec062e9e44",
+        "started": 1796958839.4495575,
+        "ended": 1796959139.3601203,
+        "state": "complete",
+        "frames": 21004,
+        "thermal": 173.1560000000045,
+        "manual": 0.0
+      }
+    ],
+    "missing_record_links": 0,
+    "storage": {
+      "metadata": 2637201,
+      "automatic_art": 0,
+      "protected_art": 0,
+      "caches": 0,
+      "other": 32769,
+      "total": 2669970
+    },
+    "png_files": []
+  }
+}

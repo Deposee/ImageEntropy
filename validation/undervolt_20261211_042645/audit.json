@@ -1,0 +1,98 @@
+{
+  "validation\\undervolt_20261211_042645\\short": {
+    "integrity": "ok",
+    "runs": [
+      {
+        "id": "eabb57bdc60f44bea3d3e7249b19f055",
+        "seed": "321321",
+        "next_frame": 1000,
+        "confirmed": 1000,
+        "skipped": 0,
+        "inflight": 0,
+        "runtime": 7.5540886,
+        "state": "complete"
+      }
+    ],
+    "p3_records_rows": 81,
+    "p3_hist_rows": 955,
+    "p3_coverage_rows": 167,
+    "p4_discoveries_rows": 31,
+    "p4_links_rows": 81,
+    "p4_session_hist_rows": 955,
+    "p4_invocations_rows": 1,
+    "p4_originals_rows": 0,
+    "eligible_components": 10657,
+    "invalid_coverage": 0,
+    "unresolved_intents": 0,
+    "invocations": [
+      {
+        "id": "9630fd92fd644369b596f4bf42296406",
+        "run": "eabb57bdc60f44bea3d3e7249b19f055",
+        "started": 1796959610.799271,
+        "ended": 1796959618.1227038,
+        "state": "complete",
+        "frames": 1000,
+        "thermal": 0.0,
+        "manual": 0.0
+      }
+    ],
+    "missing_record_links": 0,
+    "storage": {
+      "metadata": 1805664,
+      "automatic_art": 0,
+      "protected_art": 0,
+      "caches": 0,
+      "other": 32769,
+      "total": 1838433
+    },
+    "png_files": []
+  },
+  "validation\\undervolt_20261211_042645\\sustained": {
+    "integrity": "ok",
+    "runs": [
+      {
+        "id": "e417810358604a199561c072d06f0751",
+        "seed": "16933367532425046851",
+        "next_frame": 24136,
+        "confirmed": 24136,
+        "skipped": 0,
+        "inflight": 0,
+        "runtime": 300.1263646,
+        "state": "complete"
+      }
+    ],
+    "p3_records_rows": 116,
+    "p3_hist_rows": 1482,
+    "p3_coverage_rows": 167,
+    "p4_discoveries_rows": 56,
+    "p4_links_rows": 116,
+    "p4_session_hist_rows": 1482,
+    "p4_invocations_rows": 1,
+    "p4_originals_rows": 0,
+    "eligible_components": 259645,
+    "invalid_coverage": 0,
+    "unresolved_intents": 0,
+    "invocations": [
+      {
+        "id": "d31921fd199a4eaebee282c9ee7804ce",
+        "run": "e417810358604a199561c072d06f0751",
+        "started": 1796959618.7608523,
+        "ended": 1796959918.6583936,
+        "state": "complete",
+        "frames": 24136,
+        "thermal": 149.76699999999983,
+        "manual": 0.0
+      }
+    ],
+    "missing_record_links": 0,
+    "storage": {
+      "metadata": 2596242,
+      "automatic_art": 0,
+      "protected_art": 0,
+      "caches": 0,
+      "other": 32769,
+      "total": 2629011
+    },
+    "png_files": []
+  }
+}

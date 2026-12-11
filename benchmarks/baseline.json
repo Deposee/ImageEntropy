@@ -1,0 +1,23 @@
+{
+  "seed": 12345,
+  "width": 1920,
+  "height": 1080,
+  "gpu": "NVIDIA GeForce RTX 2070 SUPER",
+  "generation": {
+    "wall_seconds": 0.0006281190000000003,
+    "gpu_ms": 0.609354248046875
+  },
+  "tiny_detection": {
+    "wall_seconds": 0.008512085,
+    "gpu_ms": 8.5121142578125
+  },
+  "local_detection": {
+    "wall_seconds": 0.15070802999999997,
+    "gpu_ms": 150.7092529296875
+  },
+  "combined_tiny": {
+    "wall_seconds": 0.009034467,
+    "gpu_ms": 9.034522094726562,
+    "images_per_second": 110.68721596968588
+  }
+}

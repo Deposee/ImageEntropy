@@ -1,0 +1,61 @@
+{
+  "totals": {
+    "images": 3,
+    "pixels": 3072,
+    "edge_tests": 11904,
+    "components": 5572,
+    "runtime": 0.35677369999999997
+  },
+  "storage_bytes": 104127,
+  "preview": "validation\\final_cli\\leaders.png",
+  "leaders": [
+    [
+      "components-v2-philox10:t64:component:0",
+      4,
+      1
+    ],
+    [
+      "components-v2-philox10:t64:component:1",
+      5,
+      2
+    ],
+    [
+      "components-v2-philox10:t64:line:v",
+      4,
+      3
+    ],
+    [
+      "components-v2-philox10:t64:line:h",
+      4,
+      4
+    ]
+  ],
+  "empirical": {
+    "components-v2-philox10:observations:t0": {
+      "frames": 3,
+      "neighbor_pairs_tested": 5952,
+      "matching_pairs": 0,
+      "empirical_pair_probability": 0.0,
+      "exact_pair_probability": 5.960464477539063e-08,
+      "exact_component_size_counts_1_to_64": {
+        "1": 3072
+      },
+      "large_component_log2_bins": {}
+    },
+    "components-v2-philox10:observations:t64": {
+      "frames": 3,
+      "neighbor_pairs_tested": 5952,
+      "matching_pairs": 574,
+      "empirical_pair_probability": 0.09643817204301075,
+      "exact_pair_probability": 0.08543380629271269,
+      "exact_component_size_counts_1_to_64": {
+        "1": 2073,
+        "2": 323,
+        "3": 71,
+        "4": 25,
+        "5": 8
+      },
+      "large_component_log2_bins": {}
+    }
+  }
+}

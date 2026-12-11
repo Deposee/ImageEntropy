@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790">
+<rect width="1200" height="790" fill="#fafafa"/>
+<text x="24" y="28" font-family="sans-serif" font-size="18">Eligible-component distributions: 1920x1080, tolerance 24, search</text>
+<text x="30" y="70" font-family="sans-serif" font-size="14">Area: bins 0..63 = 1..64, then log2</text>
+<rect x="77.81" y="95.00" width="15.44" height="135.00" fill="#337eae"/>
+<rect x="93.75" y="226.83" width="15.44" height="3.17" fill="#337eae"/>
+<rect x="109.69" y="229.97" width="15.44" height="0.03" fill="#337eae"/>
+<text x="545" y="230" font-family="sans-serif" font-size="10">0</text>
+<text x="545" y="162.5" font-family="sans-serif" font-size="10">5047</text>
+<text x="545" y="95" font-family="sans-serif" font-size="10">10095</text>
+<text x="30" y="250" font-family="sans-serif" font-size="11">bin 0 to 31 | eligible 10334 | evaluated 10334 | missing 0</text>
+<text x="620" y="70" font-family="sans-serif" font-size="14">Maximum RGB range: exact byte values</text>
+<rect x="686.23" y="229.70" width="6.12" height="0.30" fill="#337eae"/>
+<rect x="692.86" y="229.41" width="6.12" height="0.59" fill="#337eae"/>
+<rect x="706.10" y="228.22" width="6.12" height="1.78" fill="#337eae"/>
+<rect x="712.73" y="228.22" width="6.12" height="1.78" fill="#337eae"/>
+<rect x="719.35" y="227.03" width="6.12" height="2.97" fill="#337eae"/>
+<rect x="725.97" y="221.40" width="6.12" height="8.60" fill="#337eae"/>
+<rect x="732.60" y="222.88" width="6.12" height="7.12" fill="#337eae"/>
+<rect x="739.22" y="216.65" width="6.12" height="13.35" fill="#337eae"/>
+<rect x="745.84" y="210.71" width="6.12" height="19.29" fill="#337eae"/>
+<rect x="752.47" y="205.08" width="6.12" height="24.92" fill="#337eae"/>
+<rect x="759.09" y="182.82" width="6.12" height="47.18" fill="#337eae"/>
+<rect x="765.71" y="171.85" width="6.12" height="58.15" fill="#337eae"/>
+<rect x="772.34" y="147.52" width="6.12" height="82.48" fill="#337eae"/>
+<rect x="778.96" y="105.98" width="6.12" height="124.02" fill="#337eae"/>
+<rect x="785.58" y="157.01" width="6.12" height="72.99" fill="#337eae"/>
+<rect x="792.21" y="144.85" width="6.12" height="85.15" fill="#337eae"/>
+<rect x="798.83" y="138.91" width="6.12" height="91.09" fill="#337eae"/>
+<rect x="805.45" y="141.88" width="6.12" height="88.12" fill="#337eae"/>
+<rect x="812.08" y="126.15" width="6.12" height="103.85" fill="#337eae"/>
+<rect x="818.70" y="120.22" width="6.12" height="109.78" fill="#337eae"/>
+<rect x="825.32" y="111.91" width="6.12" height="118.09" fill="#337eae"/>
+<rect x="831.95" y="104.79" width="6.12" height="125.21" fill="#337eae"/>
+<rect x="838.57" y="102.42" width="6.12" height="127.58" fill="#337eae"/>
+<rect x="845.19" y="116.66" width="6.12" height="113.34" fill="#337eae"/>
+<rect x="851.82" y="95.00" width="6.12" height="135.00" fill="#337eae"/>
+<rect x="858.44" y="113.69" width="6.12" height="116.31" fill="#337eae"/>
+<rect x="865.06" y="101.23" width="6.12" height="128.77" fill="#337eae"/>
+<rect x="871.69" y="110.43" width="6.12" height="119.57" fill="#337eae"/>
+<rect x="878.31" y="120.81" width="6.12" height="109.19" fill="#337eae"/>
+<rect x="884.94" y="113.69" width="6.12" height="116.31" fill="#337eae"/>
+<rect x="891.56" y="118.14" width="6.12" height="111.86" fill="#337eae"/>
+<rect x="898.18" y="133.27" width="6.12" height="96.73" fill="#337eae"/>
+<rect x="904.81" y="137.73" width="6.12" height="92.27" fill="#337eae"/>
+<rect x="911.43" y="148.70" width="6.12" height="81.30" fill="#337eae"/>
+<rect x="918.05" y="159.98" width="6.12" height="70.02" fill="#337eae"/>
+<rect x="924.68" y="169.47" width="6.12" height="60.53" fill="#337eae"/>
+<rect x="931.30" y="171.85" width="6.12" height="58.15" fill="#337eae"/>
+<rect x="937.92" y="181.34" width="6.12" height="48.66" fill="#337eae"/>
+<rect x="944.55" y="193.51" width="6.12" height="36.49" fill="#337eae"/>
+<rect x="951.17" y="201.81" width="6.12" height="28.19" fill="#337eae"/>
+<rect x="957.79" y="203.30" width="6.12" height="26.70" fill="#337eae"/>
+<rect x="964.42" y="195.29" width="6.12" height="34.71" fill="#337eae"/>
+<rect x="971.04" y="207.45" width="6.12" height="22.55" fill="#337eae"/>
+<rect x="977.66" y="210.42" width="6.12" height="19.58" fill="#337eae"/>
+<rect x="984.29" y="211.31" width="6.12" height="18.69" fill="#337eae"/>
+<rect x="990.91" y="216.95" width="6.12" height="13.05" fill="#337eae"/>
+<rect x="997.53" y="213.98" width="6.12" height="16.02" fill="#337eae"/>
+<rect x="1004.16" y="217.54" width="6.12" height="12.46" fill="#337eae"/>
+<rect x="1010.78" y="216.05" width="6.12" height="13.95" fill="#337eae"/>
+<rect x="1017.40" y="217.54" width="6.12" height="12.46" fill="#337eae"/>
+<rect x="1024.03" y="222.29" width="6.12" height="7.71" fill="#337eae"/>
+<rect x="1030.65" y="220.80" width="6.12" height="9.20" fill="#337eae"/>
+<rect x="1037.27" y="223.47" width="6.12" height="6.53" fill="#337eae"/>
+<rect x="1043.90" y="224.36" width="6.12" height="5.64" fill="#337eae"/>
+<rect x="1050.52" y="227.63" width="6.12" height="2.37" fill="#337eae"/>
+<rect x="1057.14" y="227.63" width="6.12" height="2.37" fill="#337eae"/>
+<rect x="1063.77" y="229.11" width="6.12" height="0.89" fill="#337eae"/>
+<rect x="1070.39" y="228.22" width="6.12" height="1.78" fill="#337eae"/>
+<rect x="1077.01" y="229.70" width="6.12" height="0.30" fill="#337eae"/>
+<rect x="1083.64" y="229.11" width="6.12" height="0.89" fill="#337eae"/>
+<rect x="1096.88" y="229.70" width="6.12" height="0.30" fill="#337eae"/>
+<rect x="1103.51" y="229.70" width="6.12" height="0.30" fill="#337eae"/>
+<rect x="1110.13" y="229.70" width="6.12" height="0.30" fill="#337eae"/>
+<rect x="1123.38" y="229.70" width="6.12" height="0.30" fill="#337eae"/>
+<text x="1135" y="230" font-family="sans-serif" font-size="10">0</text>
+<text x="1135" y="162.5" font-family="sans-serif" font-size="10">227</text>
+<text x="1135" y="95" font-family="sans-serif" font-size="10">455</text>
+<text x="620" y="250" font-family="sans-serif" font-size="11">bin 0 to 76 | eligible 10334 | evaluated 10334 | missing 0</text>
+<text x="30" y="305" font-family="sans-serif" font-size="14">4*pi*A/P^2: 32 bins on [0,1]</text>
+<rect x="221.25" y="464.98" width="15.44" height="0.02" fill="#337eae"/>
+<rect x="237.19" y="462.59" width="15.44" height="2.41" fill="#337eae"/>
+<rect x="285.00" y="330.00" width="15.44" height="135.00" fill="#337eae"/>
+<rect x="348.75" y="463.70" width="15.44" height="1.30" fill="#337eae"/>
+<rect x="428.44" y="441.98" width="15.44" height="23.02" fill="#337eae"/>
+<text x="545" y="465" font-family="sans-serif" font-size="10">0</text>
+<text x="545" y="397.5" font-family="sans-serif" font-size="10">4312</text>
+<text x="545" y="330" font-family="sans-serif" font-size="10">8625</text>
+<text x="30" y="485" font-family="sans-serif" font-size="11">bin 0 to 31 | eligible 10334 | evaluated 10334 | missing 0</text>
+<text x="620" y="305" font-family="sans-serif" font-size="14">Symmetry overlap: 32 bins on [0,1]</text>
+<rect x="954.69" y="464.98" width="15.44" height="0.02" fill="#337eae"/>
+<rect x="1002.50" y="383.83" width="15.44" height="81.17" fill="#337eae"/>
+<rect x="1018.44" y="461.32" width="15.44" height="3.68" fill="#337eae"/>
+<rect x="1114.06" y="330.00" width="15.44" height="135.00" fill="#337eae"/>
+<text x="1135" y="465" font-family="sans-serif" font-size="10">0</text>
+<text x="1135" y="397.5" font-family="sans-serif" font-size="10">3172</text>
+<text x="1135" y="330" font-family="sans-serif" font-size="10">6345</text>
+<text x="620" y="485" font-family="sans-serif" font-size="11">bin 0 to 31 | eligible 10334 | evaluated 10334 | missing 0</text>
+<text x="30" y="540" font-family="sans-serif" font-size="14">Linearity: 32 bins on [0,1]</text>
+<rect x="30.00" y="647.88" width="15.44" height="52.12" fill="#337eae"/>
+<rect x="221.25" y="699.72" width="15.44" height="0.28" fill="#337eae"/>
+<rect x="253.12" y="699.96" width="15.44" height="0.04" fill="#337eae"/>
+<rect x="269.06" y="699.96" width="15.44" height="0.04" fill="#337eae"/>
+<rect x="332.81" y="699.22" width="15.44" height="0.78" fill="#337eae"/>
+<rect x="348.75" y="631.56" width="15.44" height="68.44" fill="#337eae"/>
+<rect x="364.69" y="697.06" width="15.44" height="2.94" fill="#337eae"/>
+<rect x="380.62" y="699.61" width="15.44" height="0.39" fill="#337eae"/>
+<rect x="396.56" y="699.43" width="15.44" height="0.57" fill="#337eae"/>
+<rect x="444.38" y="565.00" width="15.44" height="135.00" fill="#337eae"/>
+<rect x="460.31" y="629.72" width="15.44" height="70.28" fill="#337eae"/>
+<rect x="476.25" y="699.68" width="15.44" height="0.32" fill="#337eae"/>
+<rect x="492.19" y="698.48" width="15.44" height="1.52" fill="#337eae"/>
+<rect x="524.06" y="667.02" width="15.44" height="32.98" fill="#337eae"/>
+<text x="545" y="700" font-family="sans-serif" font-size="10">0</text>
+<text x="545" y="632.5" font-family="sans-serif" font-size="10">1907</text>
+<text x="545" y="565" font-family="sans-serif" font-size="10">3815</text>
+<text x="30" y="720" font-family="sans-serif" font-size="11">bin 0 to 31 | eligible 10334 | evaluated 10334 | missing 0</text>
+<text x="620" y="540" font-family="sans-serif" font-size="14">Holes: 0..30, then &gt;=31</text>
+<rect x="620.00" y="565.00" width="15.44" height="135.00" fill="#337eae"/>
+<text x="1135" y="700" font-family="sans-serif" font-size="10">0</text>
+<text x="1135" y="632.5" font-family="sans-serif" font-size="10">5167</text>
+<text x="1135" y="565" font-family="sans-serif" font-size="10">10334</text>
+<text x="620" y="720" font-family="sans-serif" font-size="11">bin 0 to 31 | eligible 10334 | evaluated 10334 | missing 0</text>
+<text x="24" y="775" font-family="sans-serif" font-size="11">Counts, not probabilities. Model e623c1cbaeb3ca95. Shape/geometry tails are not calibrated familywise p-values.</text></svg>

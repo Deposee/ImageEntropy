@@ -1,0 +1,4 @@
+numpy==1.24.4
+Pillow==10.0.0
+fastrlock==0.8.2
+cupy-cuda11x==12.3.0

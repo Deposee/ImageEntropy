@@ -1,0 +1,59 @@
+{
+  "updated": 1796958308.6782272,
+  "pid": 7796,
+  "token": "c8423b4c2374f4845bf08fb10736617bc731901a88361054",
+  "state": "error",
+  "elapsed": 1.1560000000008586,
+  "thermal_paused": 0.0,
+  "thermal_percent": 0.0,
+  "values": {
+    "status": "searching",
+    "confirmed_session_frames": 40,
+    "batch_completed": 4,
+    "eligible_complete": true,
+    "last_frame": 39,
+    "art_candidates": 0,
+    "lifetime_confirmed_frames": 40,
+    "target_frames": null,
+    "elapsed_seconds": 1.2,
+    "passes": 40,
+    "average_fps": 34.6,
+    "pixels_per_second": 99374,
+    "current_fps": 261.06,
+    "eligible_per_second": 1762,
+    "confirmed_records": 52,
+    "art_bytes": 0,
+    "checkpoint_next": 40,
+    "checkpoint_at": 11108.406,
+    "pool_mib": [
+      0.8,
+      0.8
+    ],
+    "skipped_frames": 0
+  },
+  "hardware": {
+    "process_ram_mib": 30.06640625,
+    "temperature": 70.0,
+    "power": 48.65,
+    "utilization": 7.0,
+    "clock": 1605.0,
+    "memory": 1442.0,
+    "capacity": 8192.0,
+    "fan": 80.0,
+    "hotspot": null
+  },
+  "error": null,
+  "target_frames": null,
+  "duration_limit": 30.0,
+  "telemetry_age": 1.0930000000007567,
+  "run": "fa577cab6dc44fd89aed17f1f7ebeb1b",
+  "seed": "17463531359680963734",
+  "accounting": [
+    40,
+    0,
+    0
+  ],
+  "next_frame": 40,
+  "finished": true,
+  "fresh": false
+}

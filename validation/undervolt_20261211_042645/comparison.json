@@ -1,0 +1,416 @@
+{
+  "configuration": {
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "tolerances": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "batch": 8,
+    "pause_c": 82,
+    "resume_c": 76,
+    "emergency_c": 87,
+    "hardware_settings": "User-adjusted undervolt/fan curve; no hardware settings changed by this test"
+  },
+  "old_short": {
+    "state": "complete",
+    "frames": 1000,
+    "elapsed_seconds": 6.434175100000001,
+    "paused_seconds": 0.0,
+    "images_per_second": 155.42007863603212,
+    "thermal_paused_seconds": 0.0,
+    "manual_paused_seconds": 0.0,
+    "total_wall_seconds": 7.2239431,
+    "timings": {
+      "generation_seconds": 0.12233519999999842,
+      "aggregation_seconds": 0.9528330000000436,
+      "frame_seconds": 5.163710800000006,
+      "database_commit_seconds": 0.8841232999999988,
+      "label_compaction_feature_sync_seconds": 2.480180199999989,
+      "packet_transfer_seconds": 0.0010250000000207038,
+      "cpu_geometry_seconds": 0.3678896000000291,
+      "host_transfers": 2000
+    },
+    "recovery": {
+      "recovered": 0,
+      "unknown_originals_preserved": []
+    },
+    "hardware": {
+      "process_ram_mib": {
+        "min": 29.9140625,
+        "max": 276.57421875
+      },
+      "temperature": {
+        "min": 75.0,
+        "max": 77.0
+      },
+      "power": {
+        "min": 64.44,
+        "max": 98.05
+      },
+      "utilization": {
+        "min": 38.0,
+        "max": 41.0
+      },
+      "clock": {
+        "min": 1860.0,
+        "max": 1860.0
+      },
+      "memory": {
+        "min": 1334.0,
+        "max": 1564.0
+      },
+      "capacity": {
+        "min": 8192.0,
+        "max": 8192.0
+      }
+    },
+    "storage_bytes": 6341572
+  },
+  "new_short": {
+    "state": "complete",
+    "frames": 1000,
+    "elapsed_seconds": 6.7328046,
+    "paused_seconds": 0.0,
+    "images_per_second": 148.5265144929351,
+    "thermal_paused_seconds": 0.0,
+    "manual_paused_seconds": 0.0,
+    "total_wall_seconds": 7.5567371,
+    "timings": {
+      "generation_seconds": 0.14060069999999847,
+      "aggregation_seconds": 0.9585080999999711,
+      "frame_seconds": 5.3620575000000015,
+      "database_commit_seconds": 0.9550194999999979,
+      "label_compaction_feature_sync_seconds": 2.660913700000015,
+      "packet_transfer_seconds": 0.0010363000000213063,
+      "cpu_geometry_seconds": 0.3727941999999791,
+      "host_transfers": 2000
+    },
+    "recovery": {
+      "recovered": 0,
+      "unknown_originals_preserved": []
+    },
+    "hardware": {
+      "process_ram_mib": {
+        "min": 30.28125,
+        "max": 275.62109375
+      },
+      "temperature": {
+        "min": 72.0,
+        "max": 75.0
+      },
+      "power": {
+        "min": 62.17,
+        "max": 91.92
+      },
+      "utilization": {
+        "min": 22.0,
+        "max": 82.0
+      },
+      "clock": {
+        "min": 1695.0,
+        "max": 1695.0
+      },
+      "memory": {
+        "min": 1322.0,
+        "max": 1556.0
+      },
+      "capacity": {
+        "min": 8192.0,
+        "max": 8192.0
+      }
+    },
+    "storage_bytes": 6329250
+  },
+  "old_sustained": {
+    "state": "complete",
+    "frames": 21004,
+    "elapsed_seconds": 299.3440741,
+    "paused_seconds": 173.1560000000045,
+    "images_per_second": 70.16674728955324,
+    "thermal_paused_seconds": 173.1560000000045,
+    "manual_paused_seconds": 0.0,
+    "total_wall_seconds": 300.125471,
+    "timings": {
+      "generation_seconds": 2.629228400000443,
+      "aggregation_seconds": 20.04144810000247,
+      "frame_seconds": 181.53635880000456,
+      "database_commit_seconds": 18.791784800000585,
+      "label_compaction_feature_sync_seconds": 112.13599590000024,
+      "packet_transfer_seconds": 0.02215359999354405,
+      "cpu_geometry_seconds": 6.948265699994863,
+      "host_transfers": 42010
+    },
+    "recovery": {
+      "recovered": 0,
+      "unknown_originals_preserved": []
+    },
+    "hardware": {
+      "process_ram_mib": {
+        "min": 9.3671875,
+        "max": 276.921875
+      },
+      "temperature": {
+        "min": 76.0,
+        "max": 82.0
+      },
+      "power": {
+        "min": 52.68,
+        "max": 101.31
+      },
+      "utilization": {
+        "min": 1.0,
+        "max": 43.0
+      },
+      "clock": {
+        "min": 1605.0,
+        "max": 1845.0
+      },
+      "memory": {
+        "min": 1515.0,
+        "max": 1756.0
+      },
+      "capacity": {
+        "min": 8192.0,
+        "max": 8192.0
+      }
+    },
+    "storage_bytes": 7342050
+  },
+  "new_sustained": {
+    "state": "complete",
+    "frames": 24136,
+    "elapsed_seconds": 299.3171805,
+    "paused_seconds": 149.76699999999983,
+    "images_per_second": 80.63686808649462,
+    "thermal_paused_seconds": 149.76699999999983,
+    "manual_paused_seconds": 0.0,
+    "total_wall_seconds": 300.130814,
+    "timings": {
+      "generation_seconds": 3.3184914000001413,
+      "aggregation_seconds": 23.457675299989717,
+      "frame_seconds": 183.92844290000198,
+      "database_commit_seconds": 21.253005399999267,
+      "label_compaction_feature_sync_seconds": 95.92450889999975,
+      "packet_transfer_seconds": 0.024963300000308664,
+      "cpu_geometry_seconds": 8.091087000001608,
+      "host_transfers": 48272
+    },
+    "recovery": {
+      "recovered": 0,
+      "unknown_originals_preserved": []
+    },
+    "hardware": {
+      "process_ram_mib": {
+        "min": 20.07421875,
+        "max": 276.8984375
+      },
+      "temperature": {
+        "min": 73.0,
+        "max": 82.0
+      },
+      "power": {
+        "min": 58.46,
+        "max": 98.03
+      },
+      "utilization": {
+        "min": 1.0,
+        "max": 45.0
+      },
+      "clock": {
+        "min": 1605.0,
+        "max": 1695.0
+      },
+      "memory": {
+        "min": 1325.0,
+        "max": 1686.0
+      },
+      "capacity": {
+        "min": 8192.0,
+        "max": 8192.0
+      }
+    },
+    "storage_bytes": 7136306
+  },
+  "new_observer": {
+    "scope": "Observer-only benchmark: excludes SQLite, archive PNGs and full-frame host copies.",
+    "frames": 1000,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "seed": "321321",
+    "batch": 8,
+    "initialization_seconds": 0.6580701999999999,
+    "elapsed_seconds": 3.2578755,
+    "images_per_second": 306.94850064098523,
+    "eligible_components": 10657,
+    "overflow_passes": 0,
+    "host_transfers": 2000,
+    "generation_gpu_ms": 122.31958389282227,
+    "timings": {
+      "gpu_connectivity_ms": 900.6394904255867,
+      "gpu_root_compaction_ms": 470.1086722314358,
+      "gpu_geometry_features_ms": 188.0882252752781,
+      "gpu_packing_ms": 16.416319977724925,
+      "gpu_line_distribution_ms": 927.3647710382938,
+      "label_compaction_feature_sync_seconds": 2.6489076000000047,
+      "packet_transfer_seconds": 0.0007942999999839273,
+      "cpu_geometry_seconds": 0.2926332999999852
+    },
+    "hardware": {
+      "process_ram_mib": {
+        "min": 27.9453125,
+        "max": 272.91796875
+      },
+      "temperature": {
+        "min": 70.0,
+        "max": 74.0
+      },
+      "power": {
+        "min": 53.75,
+        "max": 116.14
+      },
+      "utilization": {
+        "min": 2.0,
+        "max": 81.0
+      },
+      "clock": {
+        "min": 1605.0,
+        "max": 1695.0
+      },
+      "memory": {
+        "min": 1327.0,
+        "max": 1549.0
+      },
+      "capacity": {
+        "min": 8192.0,
+        "max": 8192.0
+      }
+    },
+    "fingerprint": {
+      "implementation": "phase4-v1",
+      "source_sha256": "1e17afd78568d6437cfb9eca90bb3d66e4d35e01e3af4139234976230375b083",
+      "files": {
+        "phase3.py": "ac5c8ef34bbca3e7128e3e7a0f7ad6b12b3e7c10db52d7a8d43d431b4d7ac5a4",
+        "explorer/gpu.py": "ea9c304001e028e0183f69ffeb8e8b81ae00e057e495f1cca62e79a36e2c0562",
+        "explorer/kernels.cu": "45df848399d10f469749d1c2761932fee86437fdcc4f3bcef4fbbca8b48d1521",
+        "explorer/geometry_kernels.cu": "97b3693f6613e7bd8db58b01617f2734432f4508bed278c44017a368637b4ab7",
+        "explorer/geometry3.py": "dec0fe0d9cec6c67ffacde9dd77692f9113f7e7854b9feecc90d000759a3b74c",
+        "explorer/observer3.py": "2a7b326888bffdb817fadbd822cbce08d93a25fb6fdf5fe86641169947f8ab99",
+        "explorer/rarity3.py": "117d47958ae6343331d17d49e69efb911c64e59586a44826104dc09d528f6eee",
+        "explorer/stats3.py": "ada6f637862272ddf5e5616eacb6bd7b4ddd2c59d6d43e80fe46089baa5ee5b9",
+        "explorer/archive3.py": "d2d75b7d39de5278645abe30c9c486473edaddfb4d22d464318790715604c67c",
+        "explorer/provenance3.py": "843d2b1d87f5997c18c2fa5cf29f89b2922de8ff10334b19cdf3a60610cc5643",
+        "explorer/monitor3.py": "5255983d06da5cc217aac1c9597e1cfd7c0fe040320ca531c5a93b5e5cda3cf5",
+        "explorer/runner3.py": "f1832054012ec3db42b041444cc8041835dba8f5b6a5a71937c7e49075b54585",
+        "explorer/selection3.py": "88161d1208b2dc1b72acea800fda28866b95b0715e2ba98a3acb46cc13a951b9",
+        "explorer/views3.py": "1a5d5d975d616d5629acdf4dd055baddf8b9737c060e99114deb6e6a5fc577af",
+        "reborn.py": "f8159b4b2426e31c601c479f49f3dbd36ba1ddaa9bad5fd6b7ec3a7763000ad5",
+        "live_stats.py": "23efee315aa0673e269da3c5b07773264347b674015744c29e4b526dd28ba697",
+        "requirements.txt": "a283c2ae305ac5dd5d82c30d8fc0f2397fc77f3eb53079473ff308990ddad81b",
+        "phase4.py": "00a9290295ebbf2dd3831bf69f782c6674af3c67756fe503f04f0be0470e10db",
+        "explorer/runner4.py": "70702348d14247ce09a31fae6320cd337308ba851dd04c124b171aca4d152f04",
+        "explorer/runtime4.py": "e316aab079044d739d42eeb72fc709683d56eaa490b1a3b64bd19a7ddd28abaf",
+        "explorer/observer4.py": "e3e25faed43004bfc797240e552ecb773ce7da749d82ff08fe7a9e89aee0fea8",
+        "explorer/lines4.cu": "f643621bcbc9215c3f8cdc0203406f1921c91d2ab81adc76c84f6777c08211dc",
+        "explorer/catalog4.py": "29e1bb5851f54064d0d4a150d5e6b53402f714a0d307bfafd06b4a6362e58f61",
+        "explorer/frames4.py": "2aaf0a8541964553bb87be755a2b298a94447697b080f636eb7679765d2e0874",
+        "explorer/control4.py": "b58a28d40bc3710b557e31b70abc4d7d48cc043bd98b7e3da2f790fce411e8aa",
+        "explorer/settings4.py": "0855d17e0f1419f1211b42c673139dc60d2a76b0ac4de54cb518ba9a260e0082",
+        "explorer/selection4.py": "95f2435d3269aea238df8726c159b4d6a63c6042dec5e880fe451872077eefe8"
+      },
+      "generator": "philox4x32-10-le-v1",
+      "observation_model": "maximal-four-neighbour-rgb-linf-v1",
+      "runtime": {
+        "python": "3.8.10",
+        "sqlite": "3.35.5",
+        "packages": {
+          "numpy": "1.24.4",
+          "Pillow": "10.0.0",
+          "cupy-cuda11x": "12.3.0"
+        }
+      }
+    },
+    "pool_used_after_close": 0,
+    "pool_reserved_after_close": 0
+  },
+  "determinism": {
+    "histograms_identical": true,
+    "record_geometry_and_rgb_hashes_identical": true,
+    "histogram_bins": 955,
+    "record_positions": 81
+  },
+  "sustained_fps_change_percent": 14.921770213652486,
+  "short_fps_change_percent": -4.435439875976776,
+  "cooldown_fraction": 0.49900574354221366,
+  "telemetry": {
+    "samples": 240,
+    "ranges": {
+      "elapsed": {
+        "min": 58.10900000000038,
+        "max": 300.0619999999999,
+        "mean": 179.24715000000015
+      },
+      "temperature": {
+        "min": 76.0,
+        "max": 82.0,
+        "mean": 78.7875
+      },
+      "fan": {
+        "min": 96.0,
+        "max": 101.0,
+        "mean": 99.22457627118644
+      },
+      "power": {
+        "min": 58.46,
+        "max": 98.03,
+        "mean": 74.24100000000001
+      },
+      "utilization": {
+        "min": 1.0,
+        "max": 45.0,
+        "mean": 18.633333333333333
+      },
+      "clock": {
+        "min": 1605.0,
+        "max": 1680.0,
+        "mean": 1634.6875
+      },
+      "memory": {
+        "min": 1545.0,
+        "max": 1686.0,
+        "mean": 1562.375
+      },
+      "process_ram_mib": {
+        "min": 25.2890625,
+        "max": 28.4375,
+        "mean": 27.475390625
+      },
+      "thermal_paused": {
+        "min": 0.0,
+        "max": 149.76699999999983,
+        "mean": 78.39597083333265
+      },
+      "frames": {
+        "min": 9216,
+        "max": 24136,
+        "mean": 16150.8
+      },
+      "average_fps": {
+        "min": 78.72,
+        "max": 160.64,
+        "mean": 104.93100000000031
+      },
+      "current_fps": {
+        "min": 145.87,
+        "max": 190.0,
+        "mean": 168.41891666666666
+      }
+    }
+  }
+}

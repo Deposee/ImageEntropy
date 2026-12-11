@@ -1,0 +1,333 @@
+{
+  "validation\\phase3_baseline_z": {
+    "runs": [
+      [
+        1000,
+        14.6637145,
+        0
+      ]
+    ],
+    "benchmarks": [
+      {
+        "type": "session",
+        "algorithm": "components-v2-philox10",
+        "run": "3b98b5cd1e074f5e8113e31188dbcfab",
+        "status": "complete",
+        "images": 1000,
+        "wall_seconds": 14.798033499999999,
+        "paused_seconds": 0,
+        "hardware_ranges": {
+          "temperature": {
+            "min": 68.0,
+            "max": 73.0
+          },
+          "power": {
+            "min": 47.21,
+            "max": 95.74
+          },
+          "utilization": {
+            "min": 2.0,
+            "max": 89.0
+          },
+          "clock": {
+            "min": 1605.0,
+            "max": 1875.0
+          },
+          "memory": {
+            "min": 972.0,
+            "max": 1268.0
+          },
+          "capacity": {
+            "min": 8192.0,
+            "max": 8192.0
+          }
+        },
+        "storage_bytes": 2436389
+      }
+    ],
+    "database_integrity": "ok",
+    "files": 42,
+    "storage_bytes": 153709,
+    "png_files": [
+      "leaders.png",
+      "archive\\18\\18ab4166c106f1c592ba3428e3c317192091fd0b32cf0150757f498f8c44f76e\\context.png",
+      "archive\\25\\25f95b577c0b21df5fed58072c6196493be5a54ecf781465efb88d6fc0d84557\\context.png",
+      "archive\\27\\278498074e8afab10762e50a0a20db9dea86529da37784c51794f7c4279ccb89\\context.png",
+      "archive\\4c\\4cf895e6ce9f3053e49fe9af81ed44af028af08b526fdd746cd3d63d65c23953\\context.png",
+      "archive\\4d\\4df0efd3c2654e232df7dd065670ab146ed841eab837132db4431b007f00eb12\\context.png",
+      "archive\\62\\62d1afd614a614ef1911e43b675e7cb64d5952d21b7a2361a0f140d11c4481ce\\context.png",
+      "archive\\64\\64a9ca97d8b31ecf9d5c855ef38d52f1718cbfef4c7464354ff683411ef78c6d\\context.png",
+      "archive\\73\\739ddb1bf1888ef9746b324742c9a7ddee98ea962249a0d5071c8cbb9cd31f37\\context.png",
+      "archive\\7f\\7fa35131cceaed849f2d719db1e6cb0fec36ff404c4f3c401be3780463f1856f\\context.png",
+      "archive\\a4\\a46bfbe57986095efcdb4f6ad82ab5bf79de2fd2d2d1a2a0ee3e6888a12f1eed\\context.png",
+      "archive\\d6\\d666519ae6a563dfc6a82429c518fa59fd5fd187b04c5abe55281a8719dc8026\\context.png",
+      "archive\\eb\\eba166775f9c2b9c5b003f30c2af8193f27c9702751d682910731f093de8cb19\\context.png"
+    ]
+  },
+  "validation\\phase3_verified_release": {
+    "runs": [
+      {
+        "id": "d76f62f0165e4f9a95c0e5bcb3eecf76",
+        "seed": "321321",
+        "next": 1000,
+        "inflight": 0,
+        "confirmed": 1000,
+        "skipped": 0,
+        "state": "complete",
+        "runtime": 9.301535
+      }
+    ],
+    "benchmarks": [
+      {
+        "type": "session",
+        "state": "complete",
+        "frames": 1000,
+        "elapsed_seconds": 8.628238900000001,
+        "paused_seconds": 0.0,
+        "images_per_second": 115.8985062409433,
+        "total_wall_seconds": 9.303408899999999,
+        "timings": {
+          "generation_seconds": 0.11191039999999397,
+          "aggregation_seconds": 0.9456931000000353,
+          "frame_seconds": 7.682551199999988,
+          "database_commit_seconds": 0.576482099999998,
+          "label_compaction_feature_sync_seconds": 5.11831849999998,
+          "packet_transfer_seconds": 0.0009440000000129345,
+          "cpu_geometry_seconds": 0.3565433999999623,
+          "host_transfers": 2000
+        },
+        "recovery": {
+          "recovered": 0,
+          "unknown_originals_preserved": []
+        },
+        "hardware": {
+          "process_ram_mib": {
+            "min": 28.43359375,
+            "max": 275.5078125
+          },
+          "temperature": {
+            "min": 77.0,
+            "max": 79.0
+          },
+          "power": {
+            "min": 64.46,
+            "max": 89.57
+          },
+          "utilization": {
+            "min": 54.0,
+            "max": 74.0
+          },
+          "clock": {
+            "min": 1845.0,
+            "max": 1845.0
+          },
+          "memory": {
+            "min": 794.0,
+            "max": 1024.0
+          },
+          "capacity": {
+            "min": 8192.0,
+            "max": 8192.0
+          }
+        },
+        "storage_bytes": 4895956
+      }
+    ],
+    "p3_records_rows": 44,
+    "p3_hist_rows": 946,
+    "p3_coverage_rows": 167,
+    "p3_populations_rows": 4,
+    "p3_art_rows": 0,
+    "p3_intents_rows": 0,
+    "invalid_coverage": 0,
+    "eligible_components": 10657,
+    "art_counts": [],
+    "database_integrity": "ok",
+    "files": 6,
+    "storage_bytes": 664684,
+    "png_files": []
+  },
+  "validation\\phase3_verified_soak": {
+    "runs": [
+      {
+        "id": "8ec4e4040f344cd5ac6e1b12722ecd3e",
+        "seed": "12711859799557963284",
+        "next": 21016,
+        "inflight": 0,
+        "confirmed": 21010,
+        "skipped": 6,
+        "state": "complete",
+        "runtime": 300.0694025
+      }
+    ],
+    "benchmarks": [
+      {
+        "type": "session",
+        "state": "complete",
+        "frames": 21010,
+        "elapsed_seconds": 299.4207441,
+        "paused_seconds": 122.59299999999894,
+        "images_per_second": 70.16881900802143,
+        "total_wall_seconds": 300.070997,
+        "timings": {
+          "generation_seconds": 2.359361500000489,
+          "aggregation_seconds": 19.960611700007462,
+          "frame_seconds": 246.1142441000033,
+          "database_commit_seconds": 16.026427299999398,
+          "label_compaction_feature_sync_seconds": 130.73274560000021,
+          "packet_transfer_seconds": 0.022317600008420868,
+          "cpu_geometry_seconds": 6.852975500002799,
+          "host_transfers": 42020
+        },
+        "recovery": {
+          "recovered": 0,
+          "unknown_originals_preserved": []
+        },
+        "hardware": {
+          "process_ram_mib": {
+            "min": 18.9609375,
+            "max": 277.515625
+          },
+          "temperature": {
+            "min": 76.0,
+            "max": 82.0
+          },
+          "power": {
+            "min": 52.14,
+            "max": 91.95
+          },
+          "utilization": {
+            "min": 0.0,
+            "max": 63.0
+          },
+          "clock": {
+            "min": 1605.0,
+            "max": 1845.0
+          },
+          "memory": {
+            "min": 794.0,
+            "max": 1024.0
+          },
+          "capacity": {
+            "min": 8192.0,
+            "max": 8192.0
+          }
+        },
+        "storage_bytes": 5158364
+      }
+    ],
+    "p3_records_rows": 61,
+    "p3_hist_rows": 1427,
+    "p3_coverage_rows": 167,
+    "p3_populations_rows": 4,
+    "p3_art_rows": 0,
+    "p3_intents_rows": 0,
+    "invalid_coverage": 0,
+    "eligible_components": 225404,
+    "art_counts": [],
+    "database_integrity": "ok",
+    "files": 6,
+    "storage_bytes": 881772,
+    "png_files": []
+  },
+  "validation\\phase3_art_profile": {
+    "runs": [
+      {
+        "id": "7440f6cf7a3c42fcae59e3a3ba2b1775",
+        "seed": "271828",
+        "next": 100,
+        "inflight": 0,
+        "confirmed": 100,
+        "skipped": 0,
+        "state": "complete",
+        "runtime": 8.171074899999999
+      }
+    ],
+    "benchmarks": [
+      {
+        "type": "session",
+        "state": "complete",
+        "frames": 100,
+        "elapsed_seconds": 7.489521300000001,
+        "paused_seconds": 0.0,
+        "images_per_second": 13.35198819716288,
+        "total_wall_seconds": 8.172131,
+        "timings": {
+          "generation_seconds": 0.013055799999998285,
+          "aggregation_seconds": 0.09544740000000829,
+          "image_preservation_seconds": 4.960326499999996,
+          "frame_seconds": 7.306472700000008,
+          "database_commit_seconds": 0.06338859999999968,
+          "label_compaction_feature_sync_seconds": 0.6483966000000034,
+          "packet_transfer_seconds": 9.85999999958409e-05,
+          "cpu_geometry_seconds": 0.052430400000009314,
+          "host_transfers": 200
+        },
+        "recovery": {
+          "recovered": 0,
+          "unknown_originals_preserved": []
+        },
+        "hardware": {
+          "process_ram_mib": {
+            "min": 28.2734375,
+            "max": 292.84375
+          },
+          "temperature": {
+            "min": 77.0,
+            "max": 77.0
+          },
+          "power": {
+            "min": 53.61,
+            "max": 56.47
+          },
+          "utilization": {
+            "min": 0.0,
+            "max": 9.0
+          },
+          "clock": {
+            "min": 1605.0,
+            "max": 1605.0
+          },
+          "memory": {
+            "min": 794.0,
+            "max": 1024.0
+          },
+          "capacity": {
+            "min": 8192.0,
+            "max": 8192.0
+          }
+        },
+        "storage_bytes": 16139761
+      }
+    ],
+    "p3_records_rows": 24,
+    "p3_hist_rows": 684,
+    "p3_coverage_rows": 166,
+    "p3_populations_rows": 4,
+    "p3_art_rows": 23,
+    "p3_intents_rows": 0,
+    "invalid_coverage": 0,
+    "eligible_components": 1044,
+    "art_counts": [
+      [
+        "evicted",
+        0,
+        21,
+        130704441
+      ],
+      [
+        "present",
+        0,
+        2,
+        12448042
+      ]
+    ],
+    "database_integrity": "ok",
+    "files": 31,
+    "storage_bytes": 13387969,
+    "png_files": [
+      "phase3_art\\88\\8816004e2feb248b2da338f43d478812066f26de7f44f6ecadf3a627b06eda1c.png",
+      "phase3_art\\89\\896b36c6dd4d1842268c54d149dd7ae49ee5d1447096219a914000089003142e.png"
+    ]
+  }
+}

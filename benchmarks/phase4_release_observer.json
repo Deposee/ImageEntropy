@@ -1,0 +1,103 @@
+{
+  "scope": "Observer-only benchmark: excludes SQLite, archive PNGs and full-frame host copies.",
+  "frames": 1000,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "seed": "321321",
+  "batch": 8,
+  "initialization_seconds": 0.6575686999999999,
+  "elapsed_seconds": 3.1014500000000003,
+  "images_per_second": 322.42983120798334,
+  "eligible_components": 10657,
+  "overflow_passes": 0,
+  "host_transfers": 2000,
+  "generation_gpu_ms": 115.19558370113373,
+  "timings": {
+    "gpu_connectivity_ms": 871.7947521954775,
+    "gpu_root_compaction_ms": 425.1358704343438,
+    "gpu_geometry_features_ms": 186.61462410911918,
+    "gpu_packing_ms": 16.081408045254648,
+    "gpu_line_distribution_ms": 859.0969581753016,
+    "label_compaction_feature_sync_seconds": 2.5014754999999838,
+    "packet_transfer_seconds": 0.0008005000000039786,
+    "cpu_geometry_seconds": 0.29184169999999554
+  },
+  "hardware": {
+    "process_ram_mib": {
+      "min": 27.65625,
+      "max": 272.48046875
+    },
+    "temperature": {
+      "min": 70.0,
+      "max": 76.0
+    },
+    "power": {
+      "min": 48.95,
+      "max": 122.7
+    },
+    "utilization": {
+      "min": 2.0,
+      "max": 46.0
+    },
+    "clock": {
+      "min": 1605.0,
+      "max": 1860.0
+    },
+    "memory": {
+      "min": 1274.0,
+      "max": 1505.0
+    },
+    "capacity": {
+      "min": 8192.0,
+      "max": 8192.0
+    }
+  },
+  "fingerprint": {
+    "implementation": "phase4-v1",
+    "source_sha256": "ed3fcf578de69f6b7af18ba6c29887711d31f1691e557fa5ff2ecc7cc4c57572",
+    "files": {
+      "phase3.py": "ac5c8ef34bbca3e7128e3e7a0f7ad6b12b3e7c10db52d7a8d43d431b4d7ac5a4",
+      "explorer/gpu.py": "ea9c304001e028e0183f69ffeb8e8b81ae00e057e495f1cca62e79a36e2c0562",
+      "explorer/kernels.cu": "45df848399d10f469749d1c2761932fee86437fdcc4f3bcef4fbbca8b48d1521",
+      "explorer/geometry_kernels.cu": "97b3693f6613e7bd8db58b01617f2734432f4508bed278c44017a368637b4ab7",
+      "explorer/geometry3.py": "dec0fe0d9cec6c67ffacde9dd77692f9113f7e7854b9feecc90d000759a3b74c",
+      "explorer/observer3.py": "2a7b326888bffdb817fadbd822cbce08d93a25fb6fdf5fe86641169947f8ab99",
+      "explorer/rarity3.py": "117d47958ae6343331d17d49e69efb911c64e59586a44826104dc09d528f6eee",
+      "explorer/stats3.py": "ada6f637862272ddf5e5616eacb6bd7b4ddd2c59d6d43e80fe46089baa5ee5b9",
+      "explorer/archive3.py": "d2d75b7d39de5278645abe30c9c486473edaddfb4d22d464318790715604c67c",
+      "explorer/provenance3.py": "843d2b1d87f5997c18c2fa5cf29f89b2922de8ff10334b19cdf3a60610cc5643",
+      "explorer/monitor3.py": "5255983d06da5cc217aac1c9597e1cfd7c0fe040320ca531c5a93b5e5cda3cf5",
+      "explorer/runner3.py": "f1832054012ec3db42b041444cc8041835dba8f5b6a5a71937c7e49075b54585",
+      "explorer/selection3.py": "88161d1208b2dc1b72acea800fda28866b95b0715e2ba98a3acb46cc13a951b9",
+      "explorer/views3.py": "1a5d5d975d616d5629acdf4dd055baddf8b9737c060e99114deb6e6a5fc577af",
+      "reborn.py": "f8159b4b2426e31c601c479f49f3dbd36ba1ddaa9bad5fd6b7ec3a7763000ad5",
+      "live_stats.py": "23efee315aa0673e269da3c5b07773264347b674015744c29e4b526dd28ba697",
+      "requirements.txt": "a283c2ae305ac5dd5d82c30d8fc0f2397fc77f3eb53079473ff308990ddad81b",
+      "phase4.py": "00a9290295ebbf2dd3831bf69f782c6674af3c67756fe503f04f0be0470e10db",
+      "explorer/runner4.py": "8e39aea5950ec69aa0fbb18109b39e640467a461f8aeb155fcb41aef611fbf60",
+      "explorer/runtime4.py": "c84f0293a5d57f7c52db0c0ed6a9f6a3af6159c9ea81106c1fd704b0c3759cf1",
+      "explorer/observer4.py": "e3e25faed43004bfc797240e552ecb773ce7da749d82ff08fe7a9e89aee0fea8",
+      "explorer/lines4.cu": "f643621bcbc9215c3f8cdc0203406f1921c91d2ab81adc76c84f6777c08211dc",
+      "explorer/catalog4.py": "b338fd605295f49bc9d102ace12d92691fbccfd671e65364fefd54e540bacbec",
+      "explorer/frames4.py": "2aaf0a8541964553bb87be755a2b298a94447697b080f636eb7679765d2e0874",
+      "explorer/control4.py": "b58a28d40bc3710b557e31b70abc4d7d48cc043bd98b7e3da2f790fce411e8aa",
+      "explorer/settings4.py": "0855d17e0f1419f1211b42c673139dc60d2a76b0ac4de54cb518ba9a260e0082",
+      "explorer/selection4.py": "95f2435d3269aea238df8726c159b4d6a63c6042dec5e880fe451872077eefe8"
+    },
+    "generator": "philox4x32-10-le-v1",
+    "observation_model": "maximal-four-neighbour-rgb-linf-v1",
+    "runtime": {
+      "python": "3.8.10",
+      "sqlite": "3.35.5",
+      "packages": {
+        "numpy": "1.24.4",
+        "Pillow": "10.0.0",
+        "cupy-cuda11x": "12.3.0"
+      }
+    }
+  },
+  "pool_used_after_close": 0,
+  "pool_reserved_after_close": 0
+}

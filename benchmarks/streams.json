@@ -1,0 +1,18 @@
+{
+  "serial": {
+    "images_per_second_trials": [
+      212.8418559469292,
+      219.1334630165168,
+      219.77239491692814
+    ],
+    "average_images_per_second": 217.2492379601247
+  },
+  "double_buffered": {
+    "images_per_second_trials": [
+      209.123209121118,
+      220.09933963595122,
+      220.73924690832607
+    ],
+    "average_images_per_second": 216.6539318884651
+  }
+}

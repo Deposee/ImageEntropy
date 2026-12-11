@@ -1,0 +1,109 @@
+{
+  "letter_0": {
+    "score": 0.6907331487410822,
+    "box": [
+      732,
+      420,
+      16,
+      16
+    ],
+    "windows_tested": 494740,
+    "kind": "correlation",
+    "seconds": 0.5071086000000002
+  },
+  "letter_global_score": 0.0013298452831804752,
+  "letter_1": {
+    "score": 0.6995405051977927,
+    "box": [
+      4,
+      0,
+      16,
+      16
+    ],
+    "windows_tested": 494740,
+    "kind": "correlation",
+    "seconds": 0.4998068
+  },
+  "letter_2": {
+    "score": 0.6995405051982428,
+    "box": [
+      1904,
+      1060,
+      16,
+      16
+    ],
+    "windows_tested": 494740,
+    "kind": "correlation",
+    "seconds": 0.4839463000000004
+  },
+  "letter_3": {
+    "score": 0.6860352153518416,
+    "box": [
+      960,
+      540,
+      16,
+      16
+    ],
+    "windows_tested": 494740,
+    "kind": "correlation",
+    "seconds": 0.5132132
+  },
+  "full_hd_noise_maxima": [
+    0.13178305042369465,
+    0.11061861685735708,
+    0.11497227063791782,
+    0.1178999177795701,
+    0.12193700082545977,
+    0.10670520409209239,
+    0.10661045642671685,
+    0.1102088470235284,
+    0.1079923050039564,
+    0.11396681607608028,
+    0.10466160858433982,
+    0.10766316191508363
+  ],
+  "black": {
+    "score": 1.0,
+    "box": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "windows_tested": 494740,
+    "kind": "uniformity"
+  },
+  "gray": {
+    "score": 1.0,
+    "box": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "windows_tested": 494740,
+    "kind": "uniformity"
+  },
+  "white": {
+    "score": 1.0,
+    "box": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "windows_tested": 494740,
+    "kind": "uniformity"
+  },
+  "local_flat_patch": {
+    "score": 1.0,
+    "box": [
+      732,
+      420,
+      16,
+      16
+    ],
+    "windows_tested": 494740,
+    "kind": "uniformity"
+  }
+}

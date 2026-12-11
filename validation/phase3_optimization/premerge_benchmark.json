@@ -1,0 +1,11 @@
+{
+  "frames": 100,
+  "fps": 79.88553999829045,
+  "eligible": 1071,
+  "transfers": 500,
+  "timings": {
+    "label_compaction_feature_sync_seconds": 1.1800887999999992,
+    "packet_transfer_seconds": 0.008712800000000076,
+    "cpu_geometry_seconds": 0.03701709999999636
+  }
+}

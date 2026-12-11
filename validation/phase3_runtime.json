@@ -1,0 +1,54 @@
+{
+  "curation": {
+    "frames": 64,
+    "present_images": 2,
+    "metadata_records": 34,
+    "clean_original_hashes": true,
+    "pixel_preserving_exports": true,
+    "no_per_component_files": true
+  },
+  "calibration": {
+    "training_frames": 300,
+    "evaluation_frames": 16,
+    "seeds_disjoint": true,
+    "frozen": "cal:bcbf0d1d15d04969b5f0d81ddba108af",
+    "empirical_estimates_labeled": true,
+    "calibration_artifacts_zero": true
+  },
+  "intent_recovery": {
+    "protected_original_rebuilt": true,
+    "committed_original_rebuilt": true,
+    "corruption_rejected": true,
+    "unknown_orphan_preserved": true,
+    "hash_verified": true,
+    "budget_did_not_delete": true,
+    "unconfirmed_explicit": 4
+  },
+  "storage_budget": {
+    "paused_before_generation": true,
+    "completed_frames": 0
+  },
+  "process_recovery": {
+    "before": [
+      8,
+      8,
+      0
+    ],
+    "after": [
+      15,
+      15,
+      0,
+      "complete"
+    ],
+    "repeated_indices": false
+  },
+  "safety": {
+    "stale_telemetry_rejected": true,
+    "thermal_preflight_before_generation": true
+  },
+  "legacy": {
+    "context_pixels_match": true,
+    "clean_original_export": true,
+    "historical_files_unchanged": true
+  }
+}

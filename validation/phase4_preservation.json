@@ -1,0 +1,28 @@
+{
+  "unchanged_source_files": [
+    "inspect_run.py",
+    "live_stats.py",
+    "phase3.py",
+    "reborn.py",
+    "requirements.txt",
+    "run_support.py",
+    "explorer\\archive3.py",
+    "explorer\\geometry3.py",
+    "explorer\\geometry_kernels.cu",
+    "explorer\\gpu.py",
+    "explorer\\kernels.cu",
+    "explorer\\monitor.py",
+    "explorer\\monitor3.py",
+    "explorer\\observer3.py",
+    "explorer\\provenance3.py",
+    "explorer\\rarity.py",
+    "explorer\\rarity3.py",
+    "explorer\\runner3.py",
+    "explorer\\selection3.py",
+    "explorer\\stats3.py",
+    "explorer\\store.py",
+    "explorer\\views3.py",
+    "explorer\\__init__.py"
+  ],
+  "scientific_tables_sha256": "cfc2b2ef665d4a9fec51bbbd14408f40d1c519f257a19c1fbca084aaa2a18df4"
+}

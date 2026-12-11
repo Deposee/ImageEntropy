@@ -1,0 +1,1032 @@
+{
+  "tetromino_0": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "line"
+    ]
+  },
+  "tetromino_1": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_2": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_3": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_4": {
+    "area": 4,
+    "perimeter": 8,
+    "holes": 0,
+    "categories": [
+      "square"
+    ]
+  },
+  "tetromino_5": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_6": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_7": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_8": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_9": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_10": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_11": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_12": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "line"
+    ]
+  },
+  "tetromino_13": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_14": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_15": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_16": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_17": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "tetromino_18": {
+    "area": 4,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_0": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "line",
+      "symmetric"
+    ]
+  },
+  "poly5_1": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_2": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_3": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_4": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_5": {
+    "area": 5,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_6": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_7": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_8": {
+    "area": 5,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_9": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_10": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_11": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_12": {
+    "area": 5,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_13": {
+    "area": 5,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_14": {
+    "area": 5,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_15": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_16": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_17": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_18": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_19": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_20": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_21": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_22": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_23": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_24": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_25": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_26": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_27": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_28": {
+    "area": 5,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_29": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_30": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_31": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_32": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_33": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_34": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_35": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_36": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "line",
+      "symmetric"
+    ]
+  },
+  "poly5_37": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_38": {
+    "area": 5,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_39": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_40": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_41": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_42": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_43": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_44": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "cross",
+      "symmetric"
+    ]
+  },
+  "poly5_45": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_46": {
+    "area": 5,
+    "perimeter": 10,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_47": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_48": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_49": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_50": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_51": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_52": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_53": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_54": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_55": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_56": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_57": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_58": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly5_59": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_60": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_61": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly5_62": {
+    "area": 5,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly6_0": {
+    "area": 6,
+    "perimeter": 14,
+    "holes": 0,
+    "categories": [
+      "line",
+      "symmetric"
+    ]
+  },
+  "poly6_1": {
+    "area": 6,
+    "perimeter": 14,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly6_2": {
+    "area": 6,
+    "perimeter": 14,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly6_3": {
+    "area": 6,
+    "perimeter": 14,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "poly6_4": {
+    "area": 6,
+    "perimeter": 14,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly6_5": {
+    "area": 6,
+    "perimeter": 14,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly6_6": {
+    "area": 6,
+    "perimeter": 12,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly6_7": {
+    "area": 6,
+    "perimeter": 14,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly7_0": {
+    "area": 7,
+    "perimeter": 16,
+    "holes": 0,
+    "categories": [
+      "line",
+      "symmetric"
+    ]
+  },
+  "poly7_1": {
+    "area": 7,
+    "perimeter": 16,
+    "holes": 0,
+    "categories": [
+      "line"
+    ]
+  },
+  "poly7_2": {
+    "area": 7,
+    "perimeter": 16,
+    "holes": 0,
+    "categories": [
+      "line"
+    ]
+  },
+  "poly7_3": {
+    "area": 7,
+    "perimeter": 16,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly7_4": {
+    "area": 7,
+    "perimeter": 16,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly7_5": {
+    "area": 7,
+    "perimeter": 16,
+    "holes": 0,
+    "categories": [
+      "line"
+    ]
+  },
+  "poly7_6": {
+    "area": 7,
+    "perimeter": 16,
+    "holes": 0,
+    "categories": [
+      "line"
+    ]
+  },
+  "poly7_7": {
+    "area": 7,
+    "perimeter": 14,
+    "holes": 0,
+    "categories": [
+      "irregular"
+    ]
+  },
+  "poly8_0": {
+    "area": 8,
+    "perimeter": 18,
+    "holes": 0,
+    "categories": [
+      "line",
+      "symmetric"
+    ]
+  },
+  "poly8_1": {
+    "area": 8,
+    "perimeter": 18,
+    "holes": 0,
+    "categories": [
+      "line"
+    ]
+  },
+  "poly8_2": {
+    "area": 8,
+    "perimeter": 18,
+    "holes": 0,
+    "categories": [
+      "line"
+    ]
+  },
+  "poly8_3": {
+    "area": 8,
+    "perimeter": 18,
+    "holes": 0,
+    "categories": [
+      "line"
+    ]
+  },
+  "poly8_4": {
+    "area": 8,
+    "perimeter": 18,
+    "holes": 0,
+    "categories": [
+      "line",
+      "symmetric"
+    ]
+  },
+  "poly8_5": {
+    "area": 8,
+    "perimeter": 18,
+    "holes": 0,
+    "categories": [
+      "line"
+    ]
+  },
+  "poly8_6": {
+    "area": 8,
+    "perimeter": 18,
+    "holes": 0,
+    "categories": [
+      "line"
+    ]
+  },
+  "poly8_7": {
+    "area": 8,
+    "perimeter": 18,
+    "holes": 0,
+    "categories": [
+      "line"
+    ]
+  },
+  "disk2": {
+    "area": 13,
+    "perimeter": 20,
+    "holes": 0,
+    "categories": [
+      "disk",
+      "symmetric"
+    ]
+  },
+  "disk3": {
+    "area": 29,
+    "perimeter": 28,
+    "holes": 0,
+    "categories": [
+      "disk",
+      "symmetric"
+    ]
+  },
+  "disk4": {
+    "area": 49,
+    "perimeter": 36,
+    "holes": 0,
+    "categories": [
+      "disk",
+      "symmetric"
+    ]
+  },
+  "disk5": {
+    "area": 81,
+    "perimeter": 44,
+    "holes": 0,
+    "categories": [
+      "disk",
+      "symmetric"
+    ]
+  },
+  "thin_ring": {
+    "area": 36,
+    "perimeter": 72,
+    "holes": 1,
+    "categories": [
+      "hollow",
+      "ring",
+      "symmetric"
+    ]
+  },
+  "thick_ring": {
+    "area": 88,
+    "perimeter": 72,
+    "holes": 1,
+    "categories": [
+      "hollow",
+      "ring",
+      "symmetric"
+    ]
+  },
+  "square": {
+    "area": 25,
+    "perimeter": 20,
+    "holes": 0,
+    "categories": [
+      "square",
+      "symmetric"
+    ]
+  },
+  "rectangle": {
+    "area": 32,
+    "perimeter": 24,
+    "holes": 0,
+    "categories": [
+      "rectangle",
+      "symmetric"
+    ]
+  },
+  "staircase_line": {
+    "area": 15,
+    "perimeter": 32,
+    "holes": 0,
+    "categories": [
+      "line",
+      "symmetric"
+    ]
+  },
+  "cross": {
+    "area": 17,
+    "perimeter": 36,
+    "holes": 0,
+    "categories": [
+      "cross",
+      "symmetric"
+    ]
+  },
+  "reflection_T": {
+    "area": 12,
+    "perimeter": 26,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "comb": {
+    "area": 23,
+    "perimeter": 48,
+    "holes": 0,
+    "categories": [
+      "regular",
+      "symmetric"
+    ]
+  },
+  "edge": {
+    "area": 15,
+    "perimeter": 32,
+    "holes": 0,
+    "categories": [
+      "symmetric"
+    ]
+  },
+  "almost_symmetric": {
+    "area": 48,
+    "perimeter": 36,
+    "holes": 0,
+    "categories": [
+      "disk",
+      "approximately_symmetric"
+    ]
+  },
+  "same_bucket": {
+    "eligible_area_four": 2,
+    "measured_area_four": 2,
+    "independent_shapes": 2
+  },
+  "disconnected_thin_circle": {
+    "not_grouped_as_one_component": true,
+    "eight_neighbour_model_not_used": true
+  },
+  "overflow": {
+    "eligible": 64,
+    "evaluated": 64,
+    "duplicate_roots": false,
+    "complete": true
+  },
+  "large_uniform": {
+    "area": 4096,
+    "cheap_complete": true,
+    "advanced_explicitly_missing": true
+  },
+  "colour_drift": {
+    "edge_tolerance": 7,
+    "whole_ranges": [
+      7,
+      49
+    ]
+  },
+  "normal_image_controls": {
+    "inputs": [
+      "noise",
+      "blank",
+      "photograph"
+    ],
+    "tolerances": [
+      0,
+      24,
+      64
+    ],
+    "components_checked": 29,
+    "cpu_reference_agrees": true
+  },
+  "summary": {
+    "fixtures": 120,
+    "fixed_tetrominoes": 19,
+    "free_tetrominoes": 5,
+    "probability_bounds_monotone": true,
+    "synthetic_archive_blocked": true,
+    "historical_files_preserved": true
+  }
+}

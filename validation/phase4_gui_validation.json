@@ -1,0 +1,15 @@
+{
+  "native_qt": true,
+  "background_loading": true,
+  "unique_serial_cards": true,
+  "full_hd_cpu_viewer": true,
+  "persistent_curation": true,
+  "clean_optional_overlays": true,
+  "statistics": true,
+  "five_tetromino_atlas": true,
+  "sessions_records": true,
+  "bounded_thumbnail_cache": true,
+  "gui_close_keeps_engine": true,
+  "reopen_reconnect": true,
+  "screenshots": 5
+}

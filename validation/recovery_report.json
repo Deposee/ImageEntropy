@@ -1,0 +1,9 @@
+{
+  "killed_child_reservation": 16,
+  "completed_before_crash": 16,
+  "unconfirmed_skipped": 0,
+  "recovered_next": 23,
+  "recovered_images": 23,
+  "budget_pause": "Passed: no image generated when protected storage already over budget",
+  "thermal_pause": "Passed: forced low limit blocked generation and respected the duration limit"
+}

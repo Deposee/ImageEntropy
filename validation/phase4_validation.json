@@ -1,0 +1,58 @@
+{
+  "concurrent_storage_scan_survives_disappearing_files": true,
+  "cpu_philox": {
+    "bit_exact_gpu": true,
+    "full_hd": true,
+    "unaligned_dimensions": true,
+    "high_seed": true
+  },
+  "parallel_lines": {
+    "exact_previous_counts": true,
+    "tolerances": [
+      0,
+      8,
+      24,
+      64,
+      255
+    ],
+    "random_uniform_gradient": true,
+    "unaligned_boundaries": true
+  },
+  "identities": {
+    "stable": true,
+    "tolerance_dedup": true,
+    "distinct_streams": true,
+    "distinct_components": true,
+    "changed_membership_distinct": true,
+    "bookmarks_collections_regions_persist": true,
+    "protected_original": true,
+    "missing_protected_original_repaired": true,
+    "cleanup_preserves_protected": true
+  },
+  "sqlite_without_json1_supported": true,
+  "windows_atomic_status_retry": true,
+  "exports": {
+    "lossless": true,
+    "no_overwrite": true,
+    "no_incomplete_png": true,
+    "bounded_cache": true
+  },
+  "thermal": {
+    "explicit_86_80_supported": true,
+    "hysteresis_validated": true,
+    "hardware_ceiling_validated": true,
+    "stale_telemetry_rejected": true,
+    "independent_emergency_rejected": true,
+    "dead_thread_rejected": true,
+    "preflight_stop_before_cuda_or_reservation": true
+  },
+  "process": {
+    "pause_resume_stop": true,
+    "independent_client_reconnect": true,
+    "duplicate_writer_rejected": true,
+    "non_destructive_migration": true,
+    "session_counts_match_cumulative": true,
+    "checkpoint_balance": true,
+    "compatible_resume_ignores_legacy_pending_run": true
+  }
+}

@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# CUDA caches
+.cupy_cache/
+
+# Runtime data
+runs/
+exploration/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.log
+
+# Generated root-level reports
+/statistics.json
+/statistics.svg
+/top_ten.png
+
+# Local configuration and secrets
+.env
+.env.local
+
+# IDE and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+# Runtime artifacts
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+writer.lock
+*.prof
+
+# Generated validation runs
+/validation/controller_auto/
+/validation/controller_before/
+/validation/final_cli/
+/validation/persistent_final/
+/validation/persistent_smoke/
+/validation/persistent_soak/
+/validation/phase3_art_profile/
+/validation/phase3_baseline_z/
+/validation/phase3_release/
+/validation/phase3_release_final/
+/validation/phase3_soak/
+/validation/phase3_verified_release/
+/validation/phase3_verified_soak/
+/validation/release_soak/
+/validation/tiered_final/
+
+# Temporary Git review reports
+/git.txt
+/git_final.txt
+/git_review.txt
+
+# Temporary Git review reports
+/git.txt
+/git_final.txt
+/git_review.txt
+
+# Phase 4 generated validation workspaces
+/validation/gui_process/
+/validation/phase4_scenarios_*/
+/validation/phase4_before_cli/
+/validation/phase4_after_cli/
+/validation/phase4_final_benchmark/
+/validation/phase4_final_release/
+/validation/phase4_release_final/
+/validation/phase4_release_benchmark/
+/validation/phase4_verified_soak/
+/validation/phase4_soak/
+/validation/phase4_config_test/
+
+# Undervolt temporary workspaces (retain reports)
+/validation/undervolt_*/short/
+/validation/undervolt_*/sustained/
+
+# Runtime control and temporary files
+**/phase4_control/
+*.tmp
+
+# Git review reports
+/git_phase4.txt

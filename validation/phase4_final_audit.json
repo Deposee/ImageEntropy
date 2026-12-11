@@ -1,0 +1,135 @@
+{
+  "exploration": {
+    "integrity": "ok",
+    "runs": [
+      {
+        "id": "b6dfd06ecefd4472b50d04575ddb2e54",
+        "seed": "4276348258552141085",
+        "next_frame": 18144,
+        "confirmed": 18138,
+        "skipped": 6,
+        "inflight": 0,
+        "runtime": 202.9078819,
+        "state": "interrupted"
+      }
+    ],
+    "p3_records_rows": 80,
+    "p3_hist_rows": 1429,
+    "p3_coverage_rows": 167,
+    "p4_discoveries_rows": 50,
+    "p4_links_rows": 80,
+    "p4_session_hist_rows": 0,
+    "p4_invocations_rows": 0,
+    "p4_originals_rows": 0,
+    "eligible_components": 194419,
+    "invalid_coverage": 0,
+    "unresolved_intents": 0,
+    "invocations": [],
+    "missing_record_links": 0,
+    "storage": {
+      "metadata": 1660011,
+      "automatic_art": 0,
+      "protected_art": 0,
+      "caches": 0,
+      "other": 32769,
+      "total": 1692780
+    },
+    "png_files": []
+  },
+  "validation\\phase4_final_release": {
+    "integrity": "ok",
+    "runs": [
+      {
+        "id": "ee623acc094247009ff385ec062e9e44",
+        "seed": "10579472944907434592",
+        "next_frame": 21008,
+        "confirmed": 21004,
+        "skipped": 4,
+        "inflight": 0,
+        "runtime": 300.1219772,
+        "state": "complete"
+      }
+    ],
+    "p3_records_rows": 124,
+    "p3_hist_rows": 1457,
+    "p3_coverage_rows": 167,
+    "p4_discoveries_rows": 50,
+    "p4_links_rows": 124,
+    "p4_session_hist_rows": 1457,
+    "p4_invocations_rows": 1,
+    "p4_originals_rows": 0,
+    "eligible_components": 224504,
+    "invalid_coverage": 0,
+    "unresolved_intents": 0,
+    "invocations": [
+      {
+        "id": "5c8361a2620e4a0d980842a1ae64baa3",
+        "run": "ee623acc094247009ff385ec062e9e44",
+        "started": 1796958839.4495575,
+        "ended": 1796959139.3601203,
+        "state": "complete",
+        "frames": 21004,
+        "thermal": 173.1560000000045,
+        "manual": 0.0
+      }
+    ],
+    "missing_record_links": 0,
+    "storage": {
+      "metadata": 2637201,
+      "automatic_art": 0,
+      "protected_art": 0,
+      "caches": 0,
+      "other": 32769,
+      "total": 2669970
+    },
+    "png_files": []
+  },
+  "validation\\phase4_final_benchmark": {
+    "integrity": "ok",
+    "runs": [
+      {
+        "id": "fec4d121057c4df99c66a0ad46a5387f",
+        "seed": "321321",
+        "next_frame": 1000,
+        "confirmed": 1000,
+        "skipped": 0,
+        "inflight": 0,
+        "runtime": 7.2213114,
+        "state": "complete"
+      }
+    ],
+    "p3_records_rows": 81,
+    "p3_hist_rows": 955,
+    "p3_coverage_rows": 167,
+    "p4_discoveries_rows": 31,
+    "p4_links_rows": 81,
+    "p4_session_hist_rows": 955,
+    "p4_invocations_rows": 1,
+    "p4_originals_rows": 0,
+    "eligible_components": 10657,
+    "invalid_coverage": 0,
+    "unresolved_intents": 0,
+    "invocations": [
+      {
+        "id": "87ca9d715a124583afe713ebbb6bf6e8",
+        "run": "fec4d121057c4df99c66a0ad46a5387f",
+        "started": 1796959235.3723602,
+        "ended": 1796959242.3791509,
+        "state": "complete",
+        "frames": 1000,
+        "thermal": 0.0,
+        "manual": 0.0
+      }
+    ],
+    "missing_record_links": 0,
+    "storage": {
+      "metadata": 1809746,
+      "automatic_art": 0,
+      "protected_art": 0,
+      "caches": 0,
+      "other": 32769,
+      "total": 1842515
+    },
+    "png_files": []
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "frames": 1000,
+  "scope": "Separate Full HD engine; Qt offscreen raster rendering by default. Not a measurement of native window-compositor cost. Thermal waits included.",
+  "results": [
+    {
+      "state": "complete",
+      "frames": 1000,
+      "elapsed_seconds": 6.5500105,
+      "paused_seconds": 0.0,
+      "images_per_second": 152.6715109846007,
+      "thermal_paused_seconds": 0.0,
+      "manual_paused_seconds": 0.0,
+      "total_wall_seconds": 7.3475737,
+      "timings": {
+        "generation_seconds": 0.12871229999999922,
+        "aggregation_seconds": 0.957662800000052,
+        "frame_seconds": 5.221531699999991,
+        "database_commit_seconds": 0.8965612000000016,
+        "label_compaction_feature_sync_seconds": 2.5320315999999794,
+        "packet_transfer_seconds": 0.0011192999999973807,
+        "cpu_geometry_seconds": 0.36086459999999043,
+        "host_transfers": 2000
+      },
+      "recovery": {
+        "recovered": 0,
+        "unknown_originals_preserved": []
+      },
+      "hardware": {
+        "process_ram_mib": {
+          "min": 28.6640625,
+          "max": 275.69140625
+        },
+        "temperature": {
+          "min": 74.0,
+          "max": 76.0
+        },
+        "power": {
+          "min": 63.52,
+          "max": 95.21
+        },
+        "utilization": {
+          "min": 9.0,
+          "max": 42.0
+        },
+        "clock": {
+          "min": 1770.0,
+          "max": 1860.0
+        },
+        "memory": {
+          "min": 1265.0,
+          "max": 1504.0
+        },
+        "capacity": {
+          "min": 8192.0,
+          "max": 8192.0
+        }
+      },
+      "storage_bytes": 6291662,
+      "mode": "cli",
+      "background_operations": 0,
+      "maximum_driver_event_gap_seconds": 0.031000000000858563,
+      "gui_errors": [],
+      "qt_platform": "offscreen",
+      "data": "validation\\phase4_scenarios_1796958108\\cli"
+    },
+    {
+      "state": "complete",
+      "frames": 1000,
+      "elapsed_seconds": 6.5287325,
+      "paused_seconds": 0.0,
+      "images_per_second": 153.16908756791614,
+      "thermal_paused_seconds": 0.0,
+      "manual_paused_seconds": 0.0,
+      "total_wall_seconds": 7.336841,
+      "timings": {
+        "generation_seconds": 0.12754800000000532,
+        "aggregation_seconds": 0.9544701000000746,
+        "frame_seconds": 5.188911099999987,
+        "database_commit_seconds": 0.9051228999999967,
+        "label_compaction_feature_sync_seconds": 2.512130300000001,
+        "packet_transfer_seconds": 0.0010342999999934932,
+        "cpu_geometry_seconds": 0.3590179000000262,
+        "host_transfers": 2000
+      },
+      "recovery": {
+        "recovered": 0,
+        "unknown_originals_preserved": []
+      },
+      "hardware": {
+        "process_ram_mib": {
+          "min": 28.73828125,
+          "max": 276.2578125
+        },
+        "temperature": {
+          "min": 75.0,
+          "max": 77.0
+        },
+        "power": {
+          "min": 64.76,
+          "max": 92.67
+        },
+        "utilization": {
+          "min": 15.0,
+          "max": 41.0
+        },
+        "clock": {
+          "min": 1800.0,
+          "max": 1860.0
+        },
+        "memory": {
+          "min": 1273.0,
+          "max": 1504.0
+        },
+        "capacity": {
+          "min": 8192.0,
+          "max": 8192.0
+        }
+      },
+      "storage_bytes": 6238030,
+      "mode": "dashboard",
+      "background_operations": 0,
+      "maximum_driver_event_gap_seconds": 0.07800000000133878,
+      "gui_errors": [],
+      "qt_platform": "offscreen",
+      "data": "validation\\phase4_scenarios_1796958108\\dashboard"
+    },
+    {
+      "state": "complete",
+      "frames": 1000,
+      "elapsed_seconds": 6.553206299999999,
+      "paused_seconds": 0.0,
+      "images_per_second": 152.59705771814328,
+      "thermal_paused_seconds": 0.0,
+      "manual_paused_seconds": 0.0,
+      "total_wall_seconds": 7.3552826,
+      "timings": {
+        "generation_seconds": 0.1273403999999987,
+        "aggregation_seconds": 0.9554414000000255,
+        "frame_seconds": 5.208381400000041,
+        "database_commit_seconds": 0.9087759000000046,
+        "label_compaction_feature_sync_seconds": 2.5185921999999987,
+        "packet_transfer_seconds": 0.0010319000000338363,
+        "cpu_geometry_seconds": 0.3621812000000233,
+        "host_transfers": 2000
+      },
+      "recovery": {
+        "recovered": 0,
+        "unknown_originals_preserved": []
+      },
+      "hardware": {
+        "process_ram_mib": {
+          "min": 28.72265625,
+          "max": 275.8203125
+        },
+        "temperature": {
+          "min": 76.0,
+          "max": 78.0
+        },
+        "power": {
+          "min": 65.12,
+          "max": 94.37
+        },
+        "utilization": {
+          "min": 19.0,
+          "max": 41.0
+        },
+        "clock": {
+          "min": 1860.0,
+          "max": 1860.0
+        },
+        "memory": {
+          "min": 1275.0,
+          "max": 1506.0
+        },
+        "capacity": {
+          "min": 8192.0,
+          "max": 8192.0
+        }
+      },
+      "storage_bytes": 6336920,
+      "mode": "browse",
+      "background_operations": 0,
+      "maximum_driver_event_gap_seconds": 0.07800000000133878,
+      "gui_errors": [],
+      "qt_platform": "offscreen",
+      "data": "validation\\phase4_scenarios_1796958108\\browse"
+    },
+    {
+      "state": "complete",
+      "frames": 1000,
+      "elapsed_seconds": 6.5302227,
+      "paused_seconds": 0.0,
+      "images_per_second": 153.13413430754818,
+      "thermal_paused_seconds": 0.0,
+      "manual_paused_seconds": 0.0,
+      "total_wall_seconds": 7.3377474000000005,
+      "timings": {
+        "generation_seconds": 0.12317380000000444,
+        "aggregation_seconds": 0.955235499999997,
+        "frame_seconds": 5.1998523,
+        "database_commit_seconds": 0.8923795000000023,
+        "label_compaction_feature_sync_seconds": 2.5055138999999986,
+        "packet_transfer_seconds": 0.0010678000000057253,
+        "cpu_geometry_seconds": 0.3632819000000076,
+        "host_transfers": 2000
+      },
+      "recovery": {
+        "recovered": 0,
+        "unknown_originals_preserved": []
+      },
+      "hardware": {
+        "process_ram_mib": {
+          "min": 13.1171875,
+          "max": 275.9453125
+        },
+        "temperature": {
+          "min": 77.0,
+          "max": 79.0
+        },
+        "power": {
+          "min": 65.87,
+          "max": 93.61
+        },
+        "utilization": {
+          "min": 26.0,
+          "max": 42.0
+        },
+        "clock": {
+          "min": 1815.0,
+          "max": 1860.0
+        },
+        "memory": {
+          "min": 1265.0,
+          "max": 1505.0
+        },
+        "capacity": {
+          "min": 8192.0,
+          "max": 8192.0
+        }
+      },
+      "storage_bytes": 6271034,
+      "mode": "reconstruct",
+      "background_operations": 8,
+      "maximum_driver_event_gap_seconds": 0.07799999999951979,
+      "gui_errors": [],
+      "qt_platform": "offscreen",
+      "data": "validation\\phase4_scenarios_1796958108\\reconstruct"
+    },
+    {
+      "state": "complete",
+      "frames": 1000,
+      "elapsed_seconds": 6.501307000000001,
+      "paused_seconds": 0.0,
+      "images_per_second": 153.8152251539575,
+      "thermal_paused_seconds": 0.0,
+      "manual_paused_seconds": 0.0,
+      "total_wall_seconds": 7.3097114,
+      "timings": {
+        "generation_seconds": 0.12677179999999932,
+        "aggregation_seconds": 0.9459729999999631,
+        "frame_seconds": 5.168882599999967,
+        "database_commit_seconds": 0.8989500000000055,
+        "label_compaction_feature_sync_seconds": 2.50622970000002,
+        "packet_transfer_seconds": 0.0010401999999976042,
+        "cpu_geometry_seconds": 0.3576315999999995,
+        "host_transfers": 2000
+      },
+      "recovery": {
+        "recovered": 0,
+        "unknown_originals_preserved": []
+      },
+      "hardware": {
+        "process_ram_mib": {
+          "min": 28.54296875,
+          "max": 276.26171875
+        },
+        "temperature": {
+          "min": 77.0,
+          "max": 79.0
+        },
+        "power": {
+          "min": 66.73,
+          "max": 96.26
+        },
+        "utilization": {
+          "min": 28.0,
+          "max": 42.0
+        },
+        "clock": {
+          "min": 1800.0,
+          "max": 1860.0
+        },
+        "memory": {
+          "min": 1274.0,
+          "max": 1506.0
+        },
+        "capacity": {
+          "min": 8192.0,
+          "max": 8192.0
+        }
+      },
+      "storage_bytes": 6345183,
+      "mode": "statistics",
+      "background_operations": 0,
+      "maximum_driver_event_gap_seconds": 0.0930000000007567,
+      "gui_errors": [],
+      "qt_platform": "offscreen",
+      "data": "validation\\phase4_scenarios_1796958108\\statistics"
+    },
+    {
+      "state": "complete",
+      "frames": 1000,
+      "elapsed_seconds": 6.6335555,
+      "paused_seconds": 0.0,
+      "images_per_second": 150.7487198984014,
+      "thermal_paused_seconds": 0.0,
+      "manual_paused_seconds": 0.0,
+      "total_wall_seconds": 7.4384037,
+      "timings": {
+        "generation_seconds": 0.1280329999999994,
+        "aggregation_seconds": 0.9614310999999898,
+        "frame_seconds": 5.240345800000008,
+        "database_commit_seconds": 0.9088562999999983,
+        "label_compaction_feature_sync_seconds": 2.5346723000000004,
+        "packet_transfer_seconds": 0.0010442000000088214,
+        "cpu_geometry_seconds": 0.36433289999991914,
+        "host_transfers": 2000
+      },
+      "recovery": {
+        "recovered": 0,
+        "unknown_originals_preserved": []
+      },
+      "hardware": {
+        "process_ram_mib": {
+          "min": 28.4921875,
+          "max": 276.3828125
+        },
+        "temperature": {
+          "min": 78.0,
+          "max": 80.0
+        },
+        "power": {
+          "min": 66.84,
+          "max": 95.81
+        },
+        "utilization": {
+          "min": 12.0,
+          "max": 42.0
+        },
+        "clock": {
+          "min": 1800.0,
+          "max": 1845.0
+        },
+        "memory": {
+          "min": 1273.0,
+          "max": 1506.0
+        },
+        "capacity": {
+          "min": 8192.0,
+          "max": 8192.0
+        }
+      },
+      "storage_bytes": 54010295,
+      "mode": "export",
+      "background_operations": 8,
+      "maximum_driver_event_gap_seconds": 0.07799999999951979,
+      "gui_errors": [],
+      "qt_platform": "offscreen",
+      "data": "validation\\phase4_scenarios_1796958108\\export"
+    }
+  ]
+}

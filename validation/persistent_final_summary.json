@@ -1,0 +1,120 @@
+{
+  "totals": {
+    "images": 9848,
+    "pixels": 20420812800,
+    "edge_tests": 163248326400,
+    "components": 81345556158,
+    "runtime": 59.9993229
+  },
+  "storage_bytes": 154657,
+  "leaders": [
+    [
+      "components-v2-philox10:t24:component:0",
+      4
+    ],
+    [
+      "components-v2-philox10:t24:line:h",
+      5
+    ],
+    [
+      "components-v2-philox10:spatial",
+      118753883
+    ],
+    [
+      "components-v2-philox10:t24:line:v",
+      5
+    ],
+    [
+      "components-v2-philox10:t16:component:0",
+      4
+    ],
+    [
+      "components-v2-philox10:t24:component:1",
+      5
+    ],
+    [
+      "components-v2-philox10:t16:line:v",
+      4
+    ],
+    [
+      "components-v2-philox10:t16:line:h",
+      4
+    ],
+    [
+      "components-v2-philox10:t16:component:1",
+      5
+    ],
+    [
+      "components-v2-philox10:t24:component:2",
+      6
+    ],
+    [
+      "components-v2-philox10:t8:component:0",
+      4
+    ],
+    [
+      "components-v2-philox10:t24:component:3",
+      7
+    ]
+  ],
+  "empirical": {
+    "components-v2-philox10:observations:t0": {
+      "frames": 9848,
+      "neighbor_pairs_tested": 40812081600,
+      "matching_pairs": 2425,
+      "empirical_pair_probability": 5.9418679590212324e-08,
+      "exact_pair_probability": 5.960464477539063e-08,
+      "exact_component_size_counts_1_to_64": {
+        "1": 20420807950,
+        "2": 2425
+      },
+      "large_component_log2_bins": {}
+    },
+    "components-v2-philox10:observations:t16": {
+      "frames": 9848,
+      "neighbor_pairs_tested": 40812081600,
+      "matching_pairs": 79251628,
+      "empirical_pair_probability": 0.0019418668417050308,
+      "exact_pair_probability": 0.0019417032453930005,
+      "exact_component_size_counts_1_to_64": {
+        "1": 20262784236,
+        "2": 78305751,
+        "3": 467901,
+        "4": 3311,
+        "5": 23
+      },
+      "large_component_log2_bins": {}
+    },
+    "components-v2-philox10:observations:t24": {
+      "frames": 9848,
+      "neighbor_pairs_tested": 40812081600,
+      "matching_pairs": 247073160,
+      "empirical_pair_probability": 0.006053922032734542,
+      "exact_pair_probability": 0.00605354245089984,
+      "exact_component_size_counts_1_to_64": {
+        "1": 19931334797,
+        "2": 237846183,
+        "3": 4457886,
+        "4": 99775,
+        "5": 2495,
+        "6": 65,
+        "7": 2
+      },
+      "large_component_log2_bins": {}
+    },
+    "components-v2-philox10:observations:t8": {
+      "frames": 9848,
+      "neighbor_pairs_tested": 40812081600,
+      "matching_pairs": 11369442,
+      "empirical_pair_probability": 0.00027858030157422794,
+      "exact_pair_probability": 0.00027854252948600333,
+      "exact_component_size_counts_1_to_64": {
+        "1": 20398083615,
+        "2": 11350057,
+        "3": 9673,
+        "4": 13
+      },
+      "large_component_log2_bins": {}
+    }
+  }
+}
